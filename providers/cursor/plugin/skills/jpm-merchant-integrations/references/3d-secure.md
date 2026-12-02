@@ -14,6 +14,12 @@ The J.P. Morgan Payments Developer Portal is the **authoritative source** for 3D
 
 - [Request a 3-D Secure (3DS) authentication](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2F3-d-secure%2Fhow-to%2Fprocess-a-standalone-authentication.md) Review the 3DS authentication process: initiate, collect browser data, and handle issuer challenges to enhance security and streamline payments with our 3-D Secure API.
 
+##### 3-D Secure
+
+- [3-D Secure](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Foptimization-protection%2F3-d-secure%2F3-d-secure-1.md)
+- [3-D Secure response codes](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Foptimization-protection%2F3-d-secure%2F3-d-secure-response-codes.md) Understand our 3-D Secure API response messages and reason codes for successful, client, and server error responses.
+- [3-D Secure changelog](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Foptimization-protection%2F3-d-secure%2Fchangelog.md) Stay updated with the latest versions and enhancements to the 3-D Secure API. Review the changelog for spec and documentation updates in one place.
+
 ## When to use
 
 Use this when:

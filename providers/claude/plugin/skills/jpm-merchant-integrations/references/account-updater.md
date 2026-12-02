@@ -53,17 +53,38 @@ Fetch only the page for the step you're on. If a doc and this file disagree, the
 2. POST each card without `cardAccountAction`; persist `requestId` and `responseId`.
 3. If the response carries `expectedRecordUpdateTimestamp` (e.g. Discover), GET the result after that time.
 4. Act on `reasonMessage` per the Request doc's recommended-action table. Do not infer outcomes from undocumented values.
+5. For Visa, also check `accountUpdaterResult.networkResponse.networkAccountUpdateType`: `U` is a regular update, `R` means the issuer reversed a previous update. On `R`, run the GET to retrieve the latest update, as the Request doc instructs.
 
 ### Card registration
 
 1. Subscribe to Account Updater events via `jpm-notifications`.
 2. On card-on-file creation, POST with `cardAccountAction: "REGISTER"` (mirror the Register `.bru`); persist `requestId` against the card record. On card removal, POST with `UNREGISTER`.
-3. On each `accountUpdateNotification`, call `GET /account-updates/{transactionId}` with the notification's `transactionId` and update the stored card from `newAccountInformation`.
+3. On each `accountUpdateNotification`, call `GET /account-updates/{transactionId}` with the notification's `transactionId` and update the stored card from `newAccountInformation`. If `resultsMessage.networkAccountUpdateType` is `R` (Visa: the issuer reversed a previous update), ask the merchant how to handle it before overwriting the stored card — the portal doesn't document this case yet.
 
 ## CAT smoke test
 
 - **Inquiry:** POST cards from the Testing page and confirm each returns its documented `reasonMessage`.
 - **Registration:** (1) confirm the webhook is subscribed and reachable, (2) REGISTER a Testing-page card and confirm an `accountUpdateNotification` arrives, (3) GET with its `transactionId` and confirm the full updated card details are returned.
+
+## Relevant Documentation
+
+##### Account Updater
+
+- [Overview](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Faccount-updater%2Foverview.md) Optimize recurring payments with J.P. Morgan's Account Updater API: get real-time updates on card details, automate inquiries, and boost approval rates. Learn more on Payments Developer Portal.
+- [Brandflip logic](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Faccount-updater%2Fbrandflip.md) Account Updater API brandflip logic and bypassBrandCheckIndicator help you maximize valid account updates and enable real-time responses. Learn more on Payments Developer Portal.
+- [Incremental file](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Faccount-updater%2Faccount-updater-incremental-file.md) Optimize recurring payments with J.P. Morgan's Account Updater. Learn more on Payments Developer Portal.
+- [Testing](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Faccount-updater%2Ftesting.md) Test out J.P. Morgan's Account Updater API in our test environment. Access test card data and generate response results. Learn more on Payments Developer Portal.
+
+###### How To
+
+- [Request card account updates](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Faccount-updater%2Fhow-to%2Frequest-card-account-updates.md) Learn how to request real-time card account updates through our Account Updater API. Find out more on the J.P. Morgan Payments Developer Portal.
+- [Retrieve latest card account updates](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Faccount-updater%2Fhow-to%2Fget-latest-card-account-updates.md) Discover how to retrieve the latest card account update information through our Account Updater API. Learn more on the J.P. Morgan Payments Developer Portal.
+
+##### Account Updater
+
+- [Account Updater](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Foptimization-protection%2Faccount-updater%2Faccount-updater-oas.md)
+- [Account Updater response codes](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Foptimization-protection%2Faccount-updater%2Faccount-updater-response-codes.md) Review our Account Updater API response codes to learn about successful operations, client errors, and server issues, with a detailed list of possible causes.
+- [Account Updater changelog](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Foptimization-protection%2Faccount-updater%2Fchangelog.md) Stay updated with the latest versions and enhancements to the Account Updater API. Review the changelog for spec and documentation updates in one place.
 
 ## Sample Requests
 

@@ -80,26 +80,26 @@ flowchart LR
 
 ##### Tokenization
 
-- [Tokenization](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Foverview.md) Regional availability by tokenization type and the overall integration steps.
-- [Network tokenization](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fnetwork-tokenization.md) TRID prerequisite, required fields by card brand, approval statuses, when a cryptogram is required, and 3-D Secure.
-- [Safetech tokenization](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fsafetech-tokenization.md) How acquirer tokens work, paying with one, and the SST2 token formats.
-- [Bulk tokenization](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fbulk-tokenization.md) API vs. MFTS delivery, size limits, encryption, file naming, and record layouts for PAN2NWT, PAN2SFT, and SFT2NWT.
-- [Token lifecycle management](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Ftoken-lifecycle-management.md) Token states and their processing rules, `tokenLifecycleNotification` sub-types, and the card-details update flow.
-- [Testing](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Ftesting.md) Test cards and the trigger values that force each endpoint's outcomes, including bulk files.
+- [Tokenization](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Foverview.md) Learn the benefits of payment tokenization to simplify your token processing and protect sensitive card data.
+- [Network tokenization](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fnetwork-tokenization.md) Discover how network tokenization secures card information for payment transactions without de-tokenizing through the J.P. Morgan Tokenization API. Find out more on Payments Developer Portal.
+- [Safetech tokenization](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fsafetech-tokenization.md) Secure your card payment data with Safetech tokenization, offered through the J.P. Morgan Tokenization API. Find out more on Payments Developer Portal.
+- [Bulk tokenization](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fbulk-tokenization.md)
+- [Token lifecycle management](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Ftoken-lifecycle-management.md) Learn how to manage the token lifecycle for your tokenized card data with the J.P Morgan Tokenization API, available through Payments Developer Portal.
+- [Testing](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Ftesting.md) With our test environment, you can test tokens, token cryptograms and more. Start here to conduct a test transaction for the Tokenization API.
 
 ###### How To
 
-- [Request a token](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fhow-to%2Frequest-a-token.md) Network and Safetech provisioning, plus token information, details, and asset lookups.
-- [Request a cryptogram](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fhow-to%2Frequest-a-cryptogram.md) Required fields by card brand, the single-use rule, and token updates returned in the response.
-- [Manage token state change](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fhow-to%2Fmanage-token-state-change.md) Retrieve and update a token's state.
-- [Manage bulk tokens](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fhow-to%2Fmanage-bulk-tokens.md) Upload a bulk file by API, check its status, and download the response.
-- [Manage bulk keys](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fhow-to%2Fmanage-bulk-keys.md) MFTS onboarding and the PGP key exchange for bulk files.
+- [Request a token](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fhow-to%2Frequest-a-token.md) Learn how to request a network or Safetech token to secure payment data through the J.P. Morgan Tokenization API, available on the Payments Developer Portal.
+- [Request a cryptogram](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fhow-to%2Frequest-a-cryptogram.md) Generate cryptograms for card transactions requiring online authorization through the J.P. Morgan Tokenization API. Find out more on Payments Developer Portal.
+- [Manage token state change](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fhow-to%2Fmanage-token-state-change.md) Learn how to manage token states for processing with the J.P Morgan Tokenization API on Payments Developer Portal.
+- [Manage bulk tokens](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fhow-to%2Fmanage-bulk-tokens.md) The J.P. Morgan Tokenization API can help you manage bulk tokens. Request a bulk token upload, check the status, and download the response file. Find out more on Payments Developer Portal.
+- [Manage bulk keys](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Foptimization-protection%2Fcapabilities%2Ftokenization%2Fhow-to%2Fmanage-bulk-keys.md) Manage bulk encryption keys and tokenization files through J.P. Morgan's MFTS with the Tokenization API. Find out more on Payments Developer Portal.
 
-###### API reference
+##### Tokenization
 
-- [Tokenization API](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Foptimization-protection%2Ftokenization%2Ftokenization-oas.md) OpenAPI specification: servers, endpoints, headers, and schemas.
-- [Tokenization response codes](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Foptimization-protection%2Ftokenization%2Fresponse-codes.md) `responseStatus`, `responseCode`, and `responseMessage` values by HTTP status.
-- [Tokenization changelog](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Foptimization-protection%2Ftokenization%2Fchangelog.md) API version history, including URL, path, and header changes.
+- [Tokenization](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Foptimization-protection%2Ftokenization%2Ftokenization-oas.md)
+- [Tokenization response codes](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Foptimization-protection%2Ftokenization%2Fresponse-codes.md) Review our Tokenization API response codes to help you debug potential issues. We provide possible causes for success, denied, and error response codes.
+- [Tokenization changelog](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Foptimization-protection%2Ftokenization%2Fchangelog.md) Stay updated with the latest versions and enhancements to the Tokenization API. Review the changelog for spec and documentation updates in one place.
 
 #### Online Payments
 
