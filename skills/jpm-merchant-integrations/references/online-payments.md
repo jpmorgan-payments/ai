@@ -74,13 +74,13 @@ flowchart LR
 
 #### Online Payments
 
-- [Support](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fsupport.md)
-- [Testing](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Ftesting.md) Test your payment integration with pre-determined outcomes using test card data for Online Payments. Simulate various scenarios for 3-D Secure, network tokens, and alternative payment methods.
-- [Core concepts](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcore-concepts.md) Review the core concepts for Online Payments and Checkout APIs on J.P. Morgan's Payments Developer Portal, covering payment lifecycle, security, integration, and environment reliability.
-- [Getting started](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fgetting-started.md) Get started with J.P. Morgan's Online Payments APIs: create a developer account, set up a workspace, apply for a live account, and integrate with our payment processing services.
-- [Payment brand changes](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fpayment-brand-changes.md) The upcoming payment brand changes that would go-live soon.
-- [Currency codes](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcurrency-codes.md) Currency codes information regarding supported presentment currency, ISO currency code and currency decimal value.
 - [Online Payments](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fonline-payments.md)
+- [Getting started](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fgetting-started.md) Get started with J.P. Morgan's Online Payments APIs: create a developer account, set up a workspace, apply for a live account, and integrate with our payment processing services.
+- [Core concepts](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcore-concepts.md) Review the core concepts for Online Payments and Checkout APIs on J.P. Morgan's Payments Developer Portal, covering payment lifecycle, security, integration, and environment reliability.
+- [Payment brand changes](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fpayment-brand-changes.md) The upcoming payment brand changes that would go-live soon.
+- [Testing](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Ftesting.md) Test your payment integration with pre-determined outcomes using test card data for Online Payments. Simulate various scenarios for 3-D Secure, network tokens, and alternative payment methods.
+- [Currency codes](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcurrency-codes.md) Currency codes information regarding supported presentment currency, ISO currency code and currency decimal value.
+- [Support](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fsupport.md)
 
 ##### Online Payments
 
@@ -88,20 +88,20 @@ flowchart LR
 
 ###### Payment methods
 
-- [WeChat Pay](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fwechat-pay.md) Accept mobile payments with WeChat Pay via J.P. Morgan's Online Payments API. Supports EUR and USD. Integrate now for seamless transactions through the WeChat Pay digital wallet.
-- [Trustly](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Ftrustly.md) Boost revenue with Trustly's real-time bank transfers, reducing fees without leaving your site. Available in Europe through J.P. Morgan's Online Payments API.
-- [SEPA](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fsepa.md) Process payments securely in EUR across multiple countries by enabling SEPA direct debits for European consumers with the J.P. Morgan Online Payments API on the Payments Developer Portal.
-- [Paze](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fpaze.md) Offer seamless payments and a smooth checkout experience with Paze, a digital wallet supported by J.P. Morgan's Online Payments API.
-- [PayPal](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fpaypal.md) Enable quick and convenient online payments with PayPal, offered through J.P. Morgan's Online Payments API in the Payments Developer Portal.
-- [Konek](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fkonek.md) Browser based digital wallet which allows consumers to checkout through any merchant application/website using their financial institution.
-- [Klarna](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fklarna.md) Learn more about how to enable secure payments with Klarna as a Buy Now Pay Later (BNPL) solution for consumers with J.P. Morgan Online Payments API on Payments Developer Portal.
-- [iDEAL](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fideal.md) iDEAL enables secure bank transfers for Dutch consumers via their own banks. Integrate iDEAL with J.P. Morgan's Online Payments API for seamless payments in EUR.
-- [Google Pay](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fgoogle-pay.md) Enable seamless transactions with digital wallet Google Pay through J.P. Morgan's Online Payments API on the Payments Developer Portal.
-- [Apple Pay](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fapple-pay.md) Learn more about how to enable secure payments with Apple Pay on iOS devices with the J.P. Morgan Online Payments API on Payments Developer Portal.
-- [Alipay](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Falipay.md) Integrate Alipay to offer Chinese consumers seamless eWallet payments with the J.P. Morgan Online Payments API on the Payments Developer Portal.
-- [Affirm](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Faffirm.md) Learn more about how to enable secure payments with Affirm as a Buy Now Pay Later (BNPL) solution for consumers with J.P. Morgan Online Payments API on Payments Developer Portal.
-- [ACH](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fach.md) Provide cost-effective direct debits from US bank accounts through ACH/eCheck payments with J.P. Morgan's Online Payments API. Ideal for payroll, bills, and subscriptions.
 - [Payment methods](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fpayment-methods-overview.md) Explore the payment methods supported by J.P. Morgan's Online Payments API, including cards, wallets, and alternative payments. Check availability by region and currency.
+- [ACH](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fach.md) Provide cost-effective direct debits from US bank accounts through ACH/eCheck payments with J.P. Morgan's Online Payments API. Ideal for payroll, bills, and subscriptions.
+- [Affirm](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Faffirm.md) Learn more about how to enable secure payments with Affirm as a Buy Now Pay Later (BNPL) solution for consumers with J.P. Morgan Online Payments API on Payments Developer Portal.
+- [Alipay](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Falipay.md) Integrate Alipay to offer Chinese consumers seamless eWallet payments with the J.P. Morgan Online Payments API on the Payments Developer Portal.
+- [Apple Pay](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fapple-pay.md) Learn more about how to enable secure payments with Apple Pay on iOS devices with the J.P. Morgan Online Payments API on Payments Developer Portal.
+- [Google Pay](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fgoogle-pay.md) Enable seamless transactions with digital wallet Google Pay through J.P. Morgan's Online Payments API on the Payments Developer Portal.
+- [iDEAL](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fideal.md) iDEAL enables secure bank transfers for Dutch consumers via their own banks. Integrate iDEAL with J.P. Morgan's Online Payments API for seamless payments in EUR.
+- [Klarna](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fklarna.md) Learn more about how to enable secure payments with Klarna as a Buy Now Pay Later (BNPL) solution for consumers with J.P. Morgan Online Payments API on Payments Developer Portal.
+- [Konek](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fkonek.md) Browser based digital wallet which allows consumers to checkout through any merchant application/website using their financial institution.
+- [PayPal](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fpaypal.md) Enable quick and convenient online payments with PayPal, offered through J.P. Morgan's Online Payments API in the Payments Developer Portal.
+- [Paze](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fpaze.md) Offer seamless payments and a smooth checkout experience with Paze, a digital wallet supported by J.P. Morgan's Online Payments API.
+- [SEPA](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fsepa.md) Process payments securely in EUR across multiple countries by enabling SEPA direct debits for European consumers with the J.P. Morgan Online Payments API on the Payments Developer Portal.
+- [Trustly](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Ftrustly.md) Boost revenue with Trustly's real-time bank transfers, reducing fees without leaving your site. Available in Europe through J.P. Morgan's Online Payments API.
+- [WeChat Pay](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fwechat-pay.md) Accept mobile payments with WeChat Pay via J.P. Morgan's Online Payments API. Supports EUR and USD. Integrate now for seamless transactions through the WeChat Pay digital wallet.
 
 ###### Cards
 
@@ -123,14 +123,14 @@ flowchart LR
 
 ###### Payment enhancements
 
-- [Tokenization](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2Ftokenization.md) Discover how you can enhance security with J.P. Morgan's tokenization solutions through the Online Payments API. Replace sensitive card data with tokens for recurring and card-on-file transactions.
-- [Stored payments](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2Fstored-payments.md) Learn how to store cardholder-initiated payments for seamless transactions with the J.P. Morgan Online Payments API. Store credentials securely and let consumers use cards on file for quick purchases.
-- [Recurring payments](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2Frecurring-payments.md) Discover how to set up recurring payments for seamless transactions, securely store payment information, and automate regular payments with the J.P. Morgan Online Payments API.
-- [Real-Time Account Updater](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2Faccount-updater.md) Discover how to enhance payment processing with Real-Time Account Updater (RTAU) for Visa cards with the J.P. Morgan Online Payments API on the Payments Developer Portal.
-- [Encryption](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2Fencryption.md) Learn how to enhance security with page encryption, reducing PCI scope by encrypting card data in real-time transactions with the J.P. Morgan Online Payments API on the Payments Developer Portal.
-- [Consumer profile management](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2Fconsumer-profile-management.md) Learn how to manage consumer profiles with the J.P. Morgan Online Payments API. Create, store, and update profiles securely for seamless transactions and recurring payments.
-- [3-D Secure](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2F3d-secure.md) Learn how you can enhance security with 3-D Secure (3DS) for cardholder authentication with the J.P. Morgan Online Payments API. Reduce fraud, shift cost liability, and meet EU/UK SCA requirements.
 - [Payment enhancements](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2Fpayment-enhancement-overview.md) Enhance your payment solutions with the J.P. Morgan Online Payments API. Integrate features like fraud prevention, encryption, tokenization and more, available across various regions.
+- [3-D Secure](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2F3d-secure.md) Learn how you can enhance security with 3-D Secure (3DS) for cardholder authentication with the J.P. Morgan Online Payments API. Reduce fraud, shift cost liability, and meet EU/UK SCA requirements.
+- [Consumer profile management](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2Fconsumer-profile-management.md) Learn how to manage consumer profiles with the J.P. Morgan Online Payments API. Create, store, and update profiles securely for seamless transactions and recurring payments.
+- [Encryption](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2Fencryption.md) Learn how to enhance security with page encryption, reducing PCI scope by encrypting card data in real-time transactions with the J.P. Morgan Online Payments API on the Payments Developer Portal.
+- [Real-Time Account Updater](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2Faccount-updater.md) Discover how to enhance payment processing with Real-Time Account Updater (RTAU) for Visa cards with the J.P. Morgan Online Payments API on the Payments Developer Portal.
+- [Recurring payments](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2Frecurring-payments.md) Discover how to set up recurring payments for seamless transactions, securely store payment information, and automate regular payments with the J.P. Morgan Online Payments API.
+- [Stored payments](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2Fstored-payments.md) Learn how to store cardholder-initiated payments for seamless transactions with the J.P. Morgan Online Payments API. Store credentials securely and let consumers use cards on file for quick purchases.
+- [Tokenization](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-enhancements%2Ftokenization.md) Discover how you can enhance security with J.P. Morgan's tokenization solutions through the Online Payments API. Replace sensitive card data with tokens for recurring and card-on-file transactions.
 
 ###### Fraud Prevention
 
@@ -140,73 +140,22 @@ flowchart LR
 
 ###### How To
 
-- [Obtain a fraud score](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fhow-to%2Fget-a-fraud-score.md) Utilize Safetech fraud scoring to assess transaction risk with J.P. Morgan's Online Payments API. Generate fraud scores, analyze risk, and enhance fraud prevention strategies.
-- [Update a payment](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fhow-to%2Fupdate-a-payment.md) Learn how to make updates to existing payments, such as voiding a payment or partially reversing a payment, through the Online Payments API in the J.P Morgan Payments Developer Portal.
-- [Refund a payment](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fhow-to%2Frefund-a-payment.md) Learn how to issue payment refunds with the Online Payments API on J.P. Morgan's Payments Developer Portal, including full, partial, standalone, and multi-capture refunds.
-- [Authorize and capture a payment](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fhow-to%2Fauthorize-and-capture-a-payment.md) Learn how to authorize and capture payments with J.P. Morgan's Online Payments API on the Payments Developer Portal, including immediate, delayed, and manual captures.
 - [Verify a payment method](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fhow-to%2Fverify-a-payment.md) Learn how to verify a payment method without holding funds from the consumer's account through the Online Payments API on the J.P.Morgan Payments Developer Portal.
+- [Authorize and capture a payment](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fhow-to%2Fauthorize-and-capture-a-payment.md) Learn how to authorize and capture payments with J.P. Morgan's Online Payments API on the Payments Developer Portal, including immediate, delayed, and manual captures.
+- [Refund a payment](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fhow-to%2Frefund-a-payment.md) Learn how to issue payment refunds with the Online Payments API on J.P. Morgan's Payments Developer Portal, including full, partial, standalone, and multi-capture refunds.
+- [Update a payment](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fhow-to%2Fupdate-a-payment.md) Learn how to make updates to existing payments, such as voiding a payment or partially reversing a payment, through the Online Payments API in the J.P Morgan Payments Developer Portal.
+- [Obtain a fraud score](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fhow-to%2Fget-a-fraud-score.md) Utilize Safetech fraud scoring to assess transaction risk with J.P. Morgan's Online Payments API. Generate fraud scores, analyze risk, and enhance fraud prevention strategies.
 
----
+#### Online Payments
 
-## Payment Lifecycle Workflows
+- [Online Payments](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Fonline-payments%2Foverview.md) Manage the entire payments lifecycle for multiple methods of payment, including chargebacks, transfers and more with Online Payments APIs.
+- [OAuth authentication](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Fonline-payments%2Foauth-authentication.md) Learn how to authenticate API calls using OAuth 2.0. Follow detailed steps for both testing and production environments, including certificate generation.
 
-### Authorize and Capture Flow
+##### Online Payments
 
-``` mermaid
-flowchart TD
-    A["Authorize Payment"] --> B{captureMethod?}
-    B -->|NOW| C["Auth + Capture in one step"]
-    B -->|DELAYED| D["Auth only — auto-captured later"]
-    B -->|MANUAL| E["Auth only — you capture explicitly"]
-    E --> F["POST /payments/{transactionId}/captures"]
-    F --> G{Capture type?}
-    G -->|Full| H["Capture full authorized amount"]
-    G -->|Partial| I["Capture partial amount\n+ isAmountFinal: true"]
-    G -->|Multi| J["Multiple captures against\nsame authorization"]
-    C --> K["Payment Complete"]
-    D --> K
-    H --> K
-    I --> K
-    J --> K
-```
-
-**Capture methods explained:**
-
-| `captureMethod` | Behavior |
-| --- | --- |
-| `NOW` | Authorization and capture happen in a single request. Funds are settled immediately. |
-| `DELAYED` | Authorization is placed; capture happens automatically at settlement time. |
-| `MANUAL` | Authorization is placed; you must explicitly capture via a separate API call. Use for split shipments or when the final amount is unknown at auth time. |
-
-### Void and Refund Flow
-
-``` mermaid
-flowchart TD
-    A["Authorized / Captured Payment"] --> B{Before settlement?}
-    B -->|Yes| C{Void type?}
-    C -->|Full void| D["PATCH /payments/{transactionId}\n{ isVoid: true }"]
-    C -->|Partial reversal| E["PATCH /payments/{transactionId}\n{ captureMethod: NOW, amount: reducedAmount }"]
-    B -->|No — already settled| F{Refund method?}
-    F -->|By transaction ID| G["POST /refunds\nwith transactionReferenceId"]
-    F -->|By card number| H["POST /refunds\nwith card accountNumber"]
-    D --> I["Funds released"]
-    E --> I
-    G --> J["Refund processed"]
-    H --> J
-```
-
-### Incremental Authorization Flow
-
-Use incremental authorization when the original authorized amount needs to increase (e.g., hotel stay extended, additional items added).
-
-``` mermaid
-flowchart LR
-    A["Initial Auth\nisAmountFinal: false"] --> B["PATCH /payments/{transactionId}\n{ amount: additionalAmount }"]
-    B --> C["Updated authorization total"]
-    C --> D["Capture when ready"]
-```
-
-> **Note:** The initial authorization should be `CARDHOLDER`-initiated with `isAmountFinal: false`. The incremental auth maps to message type `MINC`.
+- [Online Payments](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Fonline-payments%2Fonline-payments%2Fonline-payments-oas.md)
+- [Online Payments response codes](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Fonline-payments%2Fonline-payments%2Ferror-codes.md) Our Online Payments API response codes can help you troubleshoot issues and determine if a transaction was approved or declined.
+- [Online Payments changelog](https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fapi%2Fcommerce%2Fonline-payments%2Fonline-payments%2Fchangelog.md) Stay updated with the latest versions and enhancements to the Online Payments API. Review the changelog for spec and documentation updates in one place.
 
 ---
 
@@ -223,6 +172,8 @@ The JPM PDP payment-method page for each wallet is the source of truth and links
 - **Google Pay** — <https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fgoogle-pay.md>
 - **Paze** — <https://developer.payments.jpmorgan.com/api/llm-content?path=en%2Fdocs%2Fcommerce%2Fonline-payments%2Fcapabilities%2Fonline-payments%2Fpayment-methods%2Fpaze.md>
 
+**Send the encrypted payload; don't decrypt it.** Use the "Bundle" samples (e.g. `01 Paze - Auth-Capture (Bundle)`, `16 Auth-Capture (Apple Pay Bundle)`, `01 Google Pay - Auth-Capture (Bundle)`), which send the wallet's encrypted payload for JPM to decrypt. `02 Paze - Auth-Capture (CDPT)` is different: it sends an already-decrypted device token and cryptogram (`card.accountNumberType: DEVICE_TOKEN`, `walletProvider: PAZE`, `authentication.tokenAuthenticationValue`). Getting those values means decrypting the Paze payload first, through JPM's Wallet Decryptions API (not covered by this skill — see SKILL.md Step 2) or the merchant's own decryption. Only use the CDPT shape if the merchant says they already receive decrypted Paze tokens from elsewhere. Never build wallet decryption as part of this integration.
+
 If the PDP page doesn't link out or the linked docs are unreachable, go straight to the provider's official developer site rather than prompting the user.
 
 **Environment variables — required.** For every config value a wallet needs (merchant identifiers, gateway parameters, certificate paths, client IDs, gateway merchant IDs), reference it in code by an env variable name (e.g. `JPM_APPLEPAY_MERCHANT_ID`) and **append that variable name with an empty placeholder value to the project's `.env.example`** — do this for each value as you wire it in. Never guess a real value, never block waiting for one, and never overwrite a value the user already set; the user fills them in after the integration is built.
@@ -231,2670 +182,367 @@ If the PDP page doesn't link out or the linked docs are unreachable, go straight
 
 ## Sample Requests
 
-### Authorize and Capture Now (Card)
+Use these sample requests to understand how to interact with the online payments API and implement various payment scenarios. When generating code use these examples as a reference.
 
-One-step authorization and capture for a card payment.
+### [Online Payments / 00 Runbook / 01 US PINless Debit](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/01%20US%20PINless%20Debit)
 
-```http
-POST /payments
-Content-Type: application/json
-Authorization: Bearer {access_token}
-request-id: {unique-uuid}
-merchant-id: {your-merchant-id}
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500000",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "4470051300000000003",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "NOT_STORED",
-  "isAmountFinal": true
-}
-```
-
-### Authorize Only — Manual Capture
-
-Two-step flow: authorize first, then capture later when ready to fulfill.
-
-**Step 1 — Authorize:**
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "MANUAL",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500001",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "371144371144376",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      },
-      "cvv": 4111
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "isAmountFinal": true
-}
-```
-
-**Step 2 — Full capture:**
-
-```http
-POST /payments/{transactionId}/captures
-```
-
-```json
-{
-  "captureMethod": "NOW"
-}
-```
-
-**Step 2 (alt) — Partial capture:**
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 5000,
-  "isAmountFinal": true
-}
-```
-
-**Step 2 (alt) — Multi-capture:**
-
-```json
-{
-  "amount": 7500,
-  "multiCapture": {
-    "multiCaptureSequenceNumber": 2,
-    "multiCaptureRecordCount": 2,
-    "isFinalCapture": false
-  }
-}
-```
-
-### Void a Payment
-
-**Full void** (before settlement):
-
-```http
-PATCH /payments/{transactionId}
-```
-
-```json
-{
-  "isVoid": true
-}
-```
-
-**Partial reversal** (reduce the authorized amount):
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 5000
-}
-```
-
-### Refund a Payment
-
-**Refund by transaction ID** (linked refund):
-
-```http
-POST /refunds
-```
-
-```json
-{
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "amount": 100,
-  "currency": "USD",
-  "paymentMethodType": {
-    "transactionReference": {
-      "transactionReferenceId": "{original-transactionId}"
-    }
-  }
-}
-```
-
-**Standalone refund by card number** (unlinked):
-
-```json
-{
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "amount": 100,
-  "currency": "USD",
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "4777779999999990",
-      "expiry": {
-        "month": 12,
-        "year": 2025
-      },
-      "cvv": 411
-    }
-  }
-}
-```
-
-### Incremental Authorization
-
-Increase the authorized amount on an existing transaction (e.g., hotel extended stay):
-
-```http
-PATCH /payments/{transactionId}
-```
-
-```json
-{
-  "amount": 5000
-}
-```
-
-### Retrieve a Payment
-
-```http
-GET /payments/{transactionId}
-Content-Type: application/json
-Authorization: Bearer {access_token}
-request-id: {unique-uuid}
-merchant-id: {your-merchant-id}
-```
-
-### ACH / eCheck Payment
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "statementDescriptor": "Statement Descriptor",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Payment Company",
-      "productName": "Application Name",
-      "version": "2.0"
-    },
-    "softMerchant": {
-      "merchantPurchaseDescription": "Purchase Description"
-    }
-  },
-  "paymentMethodType": {
-    "ach": {
-      "accountNumber": "0888271156",
-      "financialInstitutionRoutingNumber": "122000247",
-      "accountType": "CHECKING"
-    }
-  },
-  "accountHolder": {
-    "firstName": "Jane",
-    "lastName": "Doe"
-  }
-}
-```
-
-### SEPA Direct Debit Payment
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 100,
-  "currency": "EUR",
-  "merchantOrderNumber": "1711500002",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "sepa": {
-      "internationalBankAccountNumber": "DE62370400440554416800",
-      "internationalBusinessIdentifierCode": "COBADEFFXXX"
-    }
-  },
-  "accountHolder": {
-    "firstName": "Jane",
-    "lastName": "Doe",
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Hauptstrasse",
-      "city": "Berlin",
-      "state": "BE",
-      "countryCode": "USA",
-      "postalCode": "10115"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "NOT_STORED",
-  "isAmountFinal": true
-}
-```
-
-### PayPal Payment (Local Payment Method)
-
-```http
-POST /payments
-```
-
-```json
-{
-  "amount": 680,
-  "currency": "EUR",
-  "merchantOrderNumber": "1711500003",
-  "statementDescriptor": "Order description",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "paypal": {
-      "preferredLanguage": "en-US",
-      "redirectedPayment": {
-        "merchantReturnUrl": "https://yoursite.com/payment-complete"
-      }
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "email": "jane.doe@email.com",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "postalCode": "92126",
-      "countryCode": "USA",
-      "state": "CA",
-      "city": "San Diego"
-    }
-  },
-  "shipTo": {
-    "fullName": "Jane Doe",
-    "shippingAddress": {
-      "line1": "123 Main Street",
-      "postalCode": "92126",
-      "countryCode": "USA",
-      "state": "CA",
-      "city": "San Diego"
-    }
-  }
-}
-```
-
-### Google Pay Payment
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 100,
-  "isAmountFinal": true,
-  "currency": "USD",
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "NOT_STORED",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    },
-    "merchantCategoryCode": 5945
-  },
-  "paymentMethodType": {
-    "googlepay": {
-      "latLong": "1,1",
-      "encryptedPaymentBundle": {
-        "encryptedPayload": "{encrypted-payload-from-google-pay-sdk}",
-        "encryptedPaymentHeader": {
-          "ephemeralPublicKey": "{ephemeral-public-key}"
-        },
-        "signature": "{signature}",
-        "protocolVersion": "ECv1"
-      }
-    }
-  }
-}
-```
-
-### Consumer Profile Create (Card on File)
-
-Create a consumer profile while processing a payment for future stored credential use:
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 100,
-  "currency": "USD",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "341134126510168",
-      "expiry": {
-        "month": 12,
-        "year": 2027
-      },
-      "cvv": 4111
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    },
-    "consumerProfileInfo": {
-      "consumerProfileRequestType": "CREATE"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "TO_BE_STORED"
-}
-```
-
-### Use Consumer Profile
-
-Pay using a previously created consumer profile:
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500004",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "consumerProfile": {
-      "consumerProfileId": "{consumer-profile-id}"
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "STORED",
-  "isAmountFinal": true
-}
-```
-
-### Safetech Fraud Check
-
-Run a fraud score check before or instead of processing a payment:
-
-```http
-POST /fraudcheck
-```
-
-```json
-{
-  "amount": 10000,
-  "currency": "USD",
-  "fraudScore": {
-    "cardholderBrowserInformation": "cardholderBrowserInformation",
-    "isFraudRuleReturn": true,
-    "sessionId": "unique-session-id",
-    "fencibleItemAmount": 1230,
-    "aNITelephoneNumber": "5131234567"
-  },
-  "accountHolder": {
-    "deviceIPAddress": "127.0.0.1",
-    "driverLicenseNumber": "T000-000-0000",
-    "email": "customer@example.com",
-    "fullName": "Jane Doe",
-    "referenceId": "unique-reference-id",
-    "consumerIdCreationDate": "2027-08-02",
-    "phone": {
-      "countryCode": 1,
-      "phoneNumber": "8888888888"
-    },
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "expiry": {
-        "month": 12,
-        "year": 2027
-      },
-      "cvv": 411,
-      "accountNumber": "4777779999999990"
-    }
-  },
-  "shipTo": {
-    "shippingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    },
-    "shippingDescription": "C"
-  },
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  }
-}
-```
-
-### Auth-Capture with Passthrough 3DS
-
-Pass 3DS authentication results you obtained externally to the payment request:
-
-> **Note — passthrough consumes, it does not authenticate.** JPM forwards a 3DS result you obtained externally; it does not run authentication here. Establish *connect vs implement* first — see the "Special note" in `../SKILL.md` Step 2.
->
-> - **Field mapping:** CAVV → `authenticationValue`, DS transaction ID → `authenticationTransactionId`, ECI → `electronicCommerceIndicator`.
-> - **Only submit on success** — a missing/placeholder cryptogram is soft-declined.
-> - **Cryptograms are single-use and time-bound** — never cache or reuse across transactions.
-> - **ECI:** `05`/`02` = fully authenticated (liability shift); `06`/`01` = attempted (network-specific).
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 54500,
-  "currency": "EUR",
-  "merchantOrderNumber": "1711500030",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "5424184049821670",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      },
-      "cvv": 123,
-      "authentication": {
-        "threeDS": {
-          "authenticationTransactionId": "{3ds-auth-transaction-id}",
-          "authenticationValue": "JAmi21makAifmwqo2120cjq1AAA="
-        },
-        "electronicCommerceIndicator": "05"
-      }
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "NOT_STORED",
-  "isAmountFinal": true
-}
-```
-
-### Auth-Capture with Orchestrated 3DS
-
-Let JPM orchestrate the 3DS authentication flow. Requires `browserInfo` and `paymentAuthenticationRequest`:
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 3000,
-  "currency": "EUR",
-  "isAmountFinal": true,
-  "initiatorType": "CARDHOLDER",
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "5112345112345114",
-      "expiry": {
-        "month": 5,
-        "year": 2040
-      },
-      "cvv": "123",
-      "paymentAuthenticationRequest": {
-        "authenticationReturnUrl": "https://yoursite.com/3ds-postback",
-        "authenticationSupportUrl": "https://yoursite.com/3ds-postback",
-        "threeDSAccountAdditionalInfo": {
-          "consumerAccountCreateLength": "NO_ACCOUNT",
-          "consumerAccountCreateTimestamp": "2026-05-29T00:00:00Z",
-          "consumerAccountUpdateLength": "CURRENT_TXN",
-          "consumerAccountUpdateTimestamp": "2026-05-29T00:00:00Z",
-          "consumerAccountPasswordUpdateTimestamp": "2026-05-29T00:00:00Z",
-          "consumerAccountPasswordChangeLength": "NO_CHANGE",
-          "consumerAccountShippingAddressLength": "CURRENT_TXN_CHANGE",
-          "consumerAccountFirstShippingDate": "2026-05-29T00:00:00Z",
-          "twentyFourHoursTransactionCount": 0,
-          "previousYearTransactionCount": 0,
-          "consumerAccount24HoursAddCardCount": 0,
-          "sixMonthTransactionCount": 0,
-          "consumerAccountSuspiciousActivityIndicator": true,
-          "consumerAccountShipNameIdenticalIndicator": true,
-          "consumerPaymentAccountLength": "NO_ACCOUNT",
-          "consumerPaymentAccountEnrollmentDate": "2026-05-29T00:00:00Z",
-          "consumerAccountAddressIdenticalIndicator": true
-        },
-        "threeDSRequestorAuthenticationInfo": {
-          "threeDSAuthenticationTimestamp": "2026-05-29T00:00:00Z",
-          "threeDSAuthenticationData": "",
-          "threeDSChallengeType": "NO_CHALLENGE",
-          "requestorAuthenticationMethod": "REQUESTOR_CRED",
-          "authenticationPurpose": "PAYMENT_TRANSACTION"
-        },
-        "threeDSRequestorPriorAuthenticationInfo": {
-          "priorAcsTransactionId": "VOGXpZvTlCmBUyPnnZfmsGDKqxRsRwPovkAE",
-          "authenticationMethod": "FRICTIONLESS"
-        },
-        "threeDSPurchaseInfo": {
-          "purchaseDate": "2026-05-29T00:00:00Z",
-          "recurringAuthorizationDayCount": 0,
-          "threeDomainSecureTransactionType": "CHECK"
-        },
-        "threeDSPurchaseRisk": {
-          "shipmentType": "CARDHOLDER_ADDRESS",
-          "deliveryTimeframe": "SAME_DAY",
-          "orderEmailAddress": "",
-          "productRepurchaseIndicator": true,
-          "productAvailabilityCode": "AVAILABLE",
-          "preOrderDate": "2026-05-29T00:00:00Z",
-          "purchasedPrepaidCardTotalAmount": 0,
-          "purchasedPrepaidCardCount": 0,
-          "prepaidCardCurrency": "USD"
-        }
-      }
-    }
-  },
-  "accountHolder": {
-    "firstName": "Jane",
-    "lastName": "Doe",
-    "email": "jane.doe@example.com",
-    "mobile": {
-      "countryCode": 1,
-      "phoneNumber": "8888888888"
-    },
-    "phone": {
-      "countryCode": 1,
-      "phoneNumber": "8888888888"
-    },
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "countryCode": "USA",
-      "postalCode": "33626"
-    }
-  },
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "browserInfo": {
-    "browserAcceptHeader": "application/json",
-    "deviceIPAddress": "192.168.1.1",
-    "browserLanguage": "en",
-    "browserColorDepth": "8",
-    "browserScreenHeight": "1",
-    "browserScreenWidth": "1",
-    "deviceLocalTimeZone": 1,
-    "browserUserAgent": "Mozilla/5.0",
-    "challengeWindowSize": "250_400",
-    "javaEnabled": true,
-    "javaScriptEnabled": true
-  }
-}
-```
-
-> **Note:** Orchestrated 3DS is a full round-trip — don't stop at the `POST`. Wire all three
-> parts: (1) redirect the browser to the challenge URL from the response, (2) a backend route
-> at `authenticationReturnUrl` that accepts the issuer's GET/POST return and sends the shopper
-> back into the app, and (3) a `GET /payments/{transactionId}` retrieve to confirm the final
-> status. Skipping (2) or (3) leaves the shopper stranded after authenticating.
-
-### Paze Payment (Bundle)
-
-Process a Paze wallet payment using the encrypted bundle from the Paze SDK:
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 100000,
-  "isAmountFinal": true,
-  "currency": "USD",
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "NOT_STORED",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "paze": {
-      "encryptedPaymentBundle": {
-        "encryptedPayload": "{encrypted-jwt-payload-from-paze-sdk}"
-      }
-    }
-  }
-}
-```
-
-### Paze CDPT (Card Data Passthrough)
-
-Process a Paze payment using decrypted card data with device token:
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 2100,
-  "currency": "USD",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "DEVICE_TOKEN",
-      "accountNumber": "4559551252257141",
-      "expiry": {
-        "month": 1,
-        "year": 2029
-      },
-      "walletProvider": "PAZE",
-      "authentication": {
-        "electronicCommerceIndicator": 5,
-        "tokenAuthenticationValue": "AwAAAAAASNLECc0AAAAAgSYAAAA="
-      }
-    }
-  },
-  "accountHolder": {
-    "firstName": "Jane",
-    "lastName": "Doe",
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "countryCode": "USA",
-      "postalCode": "33626"
-    }
-  },
-  "merchantOrderNumber": "1711500031",
-  "initiatorType": "CARDHOLDER"
-}
-```
-
-### Health Benefit Payment (HSA / IIAS)
-
-Process a healthcare payment with Health Savings Account (HSA) or Inventory Information Approval System (IIAS) data:
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "retailAddenda": {
-    "healthcareData": {
-      "totalHealthcareAmount": 10000,
-      "totalPrescriptionAmount": 10000,
-      "isIIAS": true
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "TO_BE_STORED",
-  "merchantOrderNumber": "1711500032",
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "4777779999999990",
-      "expiry": {
-        "month": 12,
-        "year": 2027
-      },
-      "isBillPayment": false
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "partialAuthorizationSupport": "NOT_SUPPORTED",
-  "isAmountFinal": false
-}
-```
-
-### Using Safetech Token
-
-Authorize using a Safetech token (tokenized card number) instead of a raw PAN:
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "MANUAL",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500033",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "SAFETECH_TOKEN",
-      "accountNumber": "371144334284376",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      }
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "NOT_STORED",
-  "isAmountFinal": true
-}
-```
-
-### Using PIE (Page Encryption)
-
-Authorize using Safetech Page Encryption to reduce PCI scope. The encrypted card data comes from the client-side PIE JavaScript library:
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "MANUAL",
-  "amount": 100,
-  "currency": "USD",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "SAFETECH_PAGE_ENCRYPTION",
-      "accountNumber": "{pie-encrypted-account-number}",
-      "cvv": "{pie-encrypted-cvv}",
-      "encryptionIntegrityCheck": "{integrity-check-value}",
-      "expiry": {
-        "month": 5,
-        "year": 2040
-      }
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "NOT_STORED",
-  "isAmountFinal": true,
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  }
-}
-```
-
-### Soft & Sub Merchant
-
-Payment with soft merchant descriptor and sub-merchant supplemental data (for payment facilitators / marketplaces):
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "MANUAL",
-  "amount": 1550,
-  "currency": "USD",
-  "statementDescriptor": "Marketplace Purchase",
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "STORED",
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "4444444444444448",
-      "expiry": {
-        "month": 12,
-        "year": 2027
-      },
-      "cvv": 111
-    }
-  },
-  "recurring": {
-    "recurringSequence": "FIRST"
-  },
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    },
-    "merchantCategoryCode": "5945",
-    "softMerchant": {
-      "name": "Sub Merchant Name",
-      "phone": "8135551234",
-      "email": "submerchant@example.com",
-      "url": "payments.jpmorgan.com",
-      "address": {
-        "line1": "123 Main Street",
-        "city": "Tampa",
-        "state": "FL",
-        "countryCode": "USA",
-        "postalCode": "33626"
-      },
-      "merchantPurchaseDescription": "Digital goods purchase"
-    }
-  },
-  "subMerchantSupplementalData": {
-    "merchantIdentification": {
-      "sellerIdentifier": "SELLER123",
-      "serviceEntitlementNumber": "SEN456",
-      "subMerchantId": "SUB789"
-    }
-  }
-}
-```
-
-### Pinless Debit
-
-Process a PINless debit card transaction (used for bill payments and ecommerce on debit networks):
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "MANUAL",
-  "amount": 10000,
-  "currency": "USD",
-  "statementDescriptor": "pulse-merchant",
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "STORED",
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "4935550000000006",
-      "expiry": {
-        "month": 12,
-        "year": 2027
-      },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  }
-}
-```
-
-### Partial Authorization
-
-Request where partial authorization is supported (e.g., prepaid card with insufficient balance):
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500034",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "5555555555555565",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "partialAuthorizationSupport": "SUPPORTED"
-}
-```
-
-### Delayed Capture
-
-Authorization with delayed auto-capture at settlement time:
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "DELAYED",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500035",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "371144371144376",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      },
-      "cvv": 4111
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "NOT_STORED",
-  "isAmountFinal": true
-}
-```
-
-### Network Tokens
-
-Use a network token (DPAN) instead of the raw PAN. Available for Visa, Mastercard, and Amex. The `accountNumberType` must be `NETWORK_TOKEN`, and CIT transactions require `authentication` with a `tokenAuthenticationValue` (cryptogram).
-
-**CIT with Network Token (Visa):**
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500040",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "NETWORK_TOKEN",
-      "accountNumber": "4761220000000237",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      },
-      "authentication": {
-        "electronicCommerceIndicator": "7",
-        "tokenAuthenticationValue": "BwAQADQFcAEAABNZIAVwEMO4oio="
-      }
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "STORED"
-}
-```
-
-**MIT with Network Token (Visa):**
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500041",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "NETWORK_TOKEN",
-      "accountNumber": "4761220000000237",
-      "originalNetworkTransactionId": "{networkTransactionId-from-initial-CIT}",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      }
-    }
-  },
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED"
-}
-```
-
-**MIT Recurring with Network Token (Visa):**
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500042",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "NETWORK_TOKEN",
-      "accountNumber": "4761220000000237",
-      "originalNetworkTransactionId": "{networkTransactionId-from-initial-CIT}",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      }
-    }
-  },
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED",
-  "recurring": {
-    "recurringSequence": "SUBSEQUENT"
-  }
-}
-```
-
-> **Note:** For Amex CIT, include `cvv` (4-digit) and `electronicCommerceIndicator: "7"` without `tokenAuthenticationValue`. For Mastercard and Visa CIT, include the `tokenAuthenticationValue` cryptogram.
-
-### Device Tokens
-
-Use a device token (e.g., from Apple Pay or Google Pay tokenized in-app). Set `accountNumberType` to `DEVICE_TOKEN`:
-
-**CIT with Device Token:**
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500043",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "DEVICE_TOKEN",
-      "accountNumber": "6011016011016011",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      },
-      "authentication": {
-        "electronicCommerceIndicator": "7",
-        "tokenAuthenticationValue": "BwAQADQFcAEAABNZIAVwEMO4oio="
-      }
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "STORED"
-}
-```
-
-**MIT with Device Token:**
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500044",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "DEVICE_TOKEN",
-      "accountNumber": "373953192351004",
-      "originalNetworkTransactionId": "{networkTransactionId-from-initial-CIT}",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      }
-    }
-  },
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED"
-}
-```
-
-### Real-Time Account Updater (RTAU)
-
-Request updated card details (new account number or expiry) in real-time with a payment. Add `accountUpdater.requestAccountUpdater: true` to the card object. Requires `merchantCategoryCode` on the merchant:
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 1000,
-  "currency": "USD",
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "STORED",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    },
-    "merchantCategoryCode": "5945"
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "PAN",
-      "accountNumber": "4112344112344113",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      },
-      "cvv": 411,
-      "accountUpdater": {
-        "requestAccountUpdater": true
-      }
-    }
-  },
-  "accountHolder": {
-    "email": "jane.doe@example.com",
-    "phone": {
-      "phoneNumber": "8888888888"
-    },
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "line2": "Apt 4B",
-      "state": "FL",
-      "city": "Tampa",
-      "postalCode": "33626",
-      "countryCode": "USA"
-    },
-    "firstName": "Jane",
-    "lastName": "Doe"
-  }
-}
-```
-
-> **RTAU responses** return updated card info in `paymentMethodType.card.accountUpdater` with fields like `accountUpdaterStatus` (`NEW_ACCOUNT`, `NEW_EXPIRY`, `NEW_ACCOUNT_AND_EXPIRY`, `MATCH_NO_UPDATE`, `CONTACT_CARDHOLDER`, `CLOSED_ACCOUNT`), `updatedAccountNumber`, and `updatedExpiry`.
-
-### Carte Bancaire (CB MOP)
-
-French domestic card network routing. Add `preferredPaymentNetworkRoutingCode: "CB"` and `preferredRoutingInitiatorCode` to route through the CB network:
-
-```http
-POST /payments
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 5000,
-  "currency": "EUR",
-  "merchantOrderNumber": "1711500050",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "5341027900000001",
-      "expiry": {
-        "month": 4,
-        "year": 2026
-      },
-      "cvv": 123,
-      "preferredPaymentNetworkRoutingCode": "CB",
-      "preferredRoutingInitiatorCode": "CONSUMER"
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Paris",
-      "state": "IDF",
-      "postalCode": "75001"
-    }
-  },
-  "isAmountFinal": true
-}
-```
-
-**CB MOP with MIT (subsequent recurring):**
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 5000,
-  "currency": "EUR",
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED",
-  "isAmountFinal": true,
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "recurring": {
-    "recurringSequence": "SUBSEQUENT",
-    "recurringNumber": 2
-  },
-  "paymentMethodType": {
-    "card": {
-      "originalNetworkTransactionId": "{networkTransactionId-from-initial-CIT}",
-      "accountNumber": "4347214204298088",
-      "expiry": {
-        "month": 5,
-        "year": 2025
-      },
-      "cvv": 123,
-      "isBillPayment": true,
-      "preferredPaymentNetworkRoutingCode": "CB",
-      "preferredRoutingInitiatorCode": "MERCHANT"
-    }
-  },
-  "merchantOrderNumber": "1711500051",
-  "accountHolder": {
-    "referenceId": "customer-reference-id"
-  }
-}
-```
-
----
-
-## Stored Credentials: CIT / MIT Reference
-
-Stored credential transactions use a combination of `initiatorType`, `accountOnFile`, `recurring`, `isAmountFinal`, and `authorizationPurpose` fields to indicate who initiated the transaction and how credentials are being used. Getting these fields right is critical for proper network compliance (Visa, Mastercard, Discover, etc.).
-
-### Key Fields
-
-| Field | Values | Description |
+| Request | Method | Endpoint |
 | --- | --- | --- |
-| `initiatorType` | `CARDHOLDER`, `MERCHANT` | Who initiated the transaction |
-| `accountOnFile` | `NOT_STORED`, `TO_BE_STORED`, `STORED` | Credential storage state |
-| `recurring.recurringSequence` | `FIRST`, `SUBSEQUENT` | Position in a recurring series |
-| `isAmountFinal` | `true`, `false` | Whether the authorized amount is final |
-| `authorizationPurpose` | `DELAYED_CHARGE`, `NO_SHOW`, `RESUBMISSION`, `REAUTHORIZATION` | Special MIT authorization purposes |
-| `recurring.isVariableAmount` | `true`, `false` | Whether amount varies per billing cycle (Mastercard CREV/MREV) |
-
-### CIT/MIT Decision Flow
-
-``` mermaid
-flowchart TD
-    A["Payment Request"] --> B{Who initiates?}
-    B -->|Cardholder present / active| C["initiatorType: CARDHOLDER"]
-    B -->|Merchant / system / background| D["initiatorType: MERCHANT"]
-
-    C --> E{Storing credentials?}
-    E -->|Not storing| F["accountOnFile: NOT_STORED\n→ CGEN"]
-    E -->|First time storing| G{Recurring?}
-    E -->|Already stored| H{Recurring?}
-
-    G -->|No| I["accountOnFile: TO_BE_STORED\n→ CSTO"]
-    G -->|First in series| J["accountOnFile: TO_BE_STORED\nrecurringSequence: FIRST\n→ CREC"]
-    G -->|Variable amount MC| J2["accountOnFile: TO_BE_STORED\nrecurringSequence: FIRST\nisVariableAmount: true\n→ CREV"]
-
-    H -->|No, one-time use| K{Amount final?}
-    H -->|First in new series| L["accountOnFile: STORED\nrecurringSequence: FIRST\n→ CREC"]
-    H -->|Subsequent in series| M["accountOnFile: STORED\nrecurringSequence: SUBSEQUENT\n→ CUSE"]
-
-    K -->|Yes| N["accountOnFile: STORED\n→ CUSE"]
-    K -->|No — estimated| O["accountOnFile: STORED\nisAmountFinal: false\n→ CEST"]
-
-    D --> P{Purpose?}
-    P -->|Unscheduled charge| Q["accountOnFile: STORED\n→ MUSE"]
-    P -->|Subsequent recurring| R["accountOnFile: STORED\nrecurringSequence: SUBSEQUENT\n→ MREC"]
-    P -->|Variable recurring MC| R2["accountOnFile: STORED\nrecurringSequence: SUBSEQUENT\nisVariableAmount: true\n→ MREV"]
-    P -->|Delayed charge| S["accountOnFile: STORED\nauthorizationPurpose: DELAYED_CHARGE\n→ MDEL"]
-    P -->|No show| T["accountOnFile: STORED\nauthorizationPurpose: NO_SHOW\n→ MNOS"]
-    P -->|Resubmission| U["accountOnFile: STORED\nauthorizationPurpose: RESUBMISSION\n→ MRSB"]
-    P -->|Reauthorization| V["accountOnFile: STORED\nauthorizationPurpose: REAUTHORIZATION\n→ MRAU"]
-```
-
----
-
-### Cardholder-Initiated Transactions (CIT)
-
-#### CGEN — One-time purchase, credentials not stored
-
-> Cardholder places an order for a one-time transaction and chooses not to store credentials.
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 100,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500010",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "PAN",
-      "accountNumber": "4055018101463717",
-      "expiry": { "month": 5, "year": 2027 },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "NOT_STORED",
-  "isAmountFinal": true
-}
-```
-
-#### CSTO — First purchase, storing credentials for future use
-
-> Cardholder places an order and chooses to store their credentials for the first time.
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 100,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500011",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "PAN",
-      "accountNumber": "4055018101463717",
-      "expiry": { "month": 5, "year": 2027 },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "TO_BE_STORED"
-}
-```
-
-#### CREC — First in a recurring series, storing credentials
-
-> Cardholder signs up for recurring payments and stores credentials for the first time.
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 100,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500012",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "PAN",
-      "accountNumber": "4055018101463717",
-      "expiry": { "month": 5, "year": 2027 },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "TO_BE_STORED",
-  "recurring": {
-    "recurringSequence": "FIRST"
-  }
-}
-```
-
-Also applies when cardholder logs in and starts a new recurring series with already-stored credentials — use `accountOnFile: "STORED"` instead.
-
-#### CUSE — Using previously stored credentials
-
-> Cardholder logs into their account and uses credentials previously stored on file.
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 100,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500013",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "PAN",
-      "accountNumber": "4055018101463717",
-      "expiry": { "month": 5, "year": 2027 },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "STORED"
-}
-```
-
-Also applies when a cardholder's recurring card was declined, the issue is resolved, and the cardholder logs back in to reprocess using the stored credential.
-
-#### CEST — Estimated amount, using stored credentials
-
-> Cardholder uses stored credentials for a purchase where the final amount is not yet known.
-
-```json
-{
-  "captureMethod": "MANUAL",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500014",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "PAN",
-      "accountNumber": "4055018101463717",
-      "expiry": { "month": 5, "year": 2027 },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "STORED",
-  "isAmountFinal": false
-}
-```
-
-#### CREV — Variable-amount recurring, first in series (Mastercard only)
-
-> Cardholder stores credentials for a recurring subscription where the amount may vary cycle to cycle (e.g., utilities). Mastercard only.
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500015",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "PAN",
-      "accountNumber": "5111001521851777",
-      "expiry": { "month": 5, "year": 2027 },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "recurring": {
-    "recurringSequence": "FIRST",
-    "agreementId": "agreement-12345",
-    "isVariableAmount": true
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "TO_BE_STORED"
-}
-```
-
----
-
-### Merchant-Initiated Transactions (MIT)
-
-> **Important:** For all merchant-initiated transactions, `accountOnFile` must be `STORED`. For Visa transactions, `originalNetworkTransactionId` is required (obtained from the initial cardholder-initiated transaction response at `paymentMethodType.card.networkResponse.networkTransactionId`).
-
-#### MUSE — Unscheduled merchant-initiated charge
-
-> Merchant charges a stored credential for an unscheduled reason (e.g., account top-up, threshold-based billing).
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500020",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "PAN",
-      "accountNumber": "4055018101463717",
-      "originalNetworkTransactionId": "{networkTransactionId-from-initial-CIT}",
-      "expiry": { "month": 5, "year": 2027 },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED"
-}
-```
-
-#### MREC — Subsequent recurring charge
-
-> Merchant processes a subsequent recurring or installment transaction.
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 100,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500021",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "PAN",
-      "accountNumber": "4055018101463717",
-      "originalNetworkTransactionId": "{networkTransactionId-from-initial-CIT}",
-      "expiry": { "month": 5, "year": 2027 },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED",
-  "recurring": {
-    "recurringSequence": "SUBSEQUENT"
-  }
-}
-```
-
-#### MREV — Variable-amount recurring, subsequent (Mastercard only)
-
-> Merchant processes a subsequent recurring charge where the amount varies (e.g., utilities billing). Mastercard only.
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500022",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "5111001521851777",
-      "originalNetworkTransactionId": "{networkTransactionId-from-initial-CIT}",
-      "expiry": { "month": 5, "year": 2027 },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "recurring": {
-    "recurringSequence": "SUBSEQUENT",
-    "isVariableAmount": true
-  },
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED"
-}
-```
-
-#### MDEL — Delayed charge
-
-> Cardholder has recurring payments and asks the merchant to delay billing. The merchant processes the delayed charge later.
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500023",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "PAN",
-      "accountNumber": "4055018101463717",
-      "originalNetworkTransactionId": "{networkTransactionId-from-initial-CIT}",
-      "expiry": { "month": 5, "year": 2027 },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED",
-  "authorizationPurpose": "DELAYED_CHARGE"
-}
-```
-
-#### MNOS — No-show charge
-
-> Cardholder had a scheduled appointment or reservation and did not show up. Merchant charges a no-show fee.
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500024",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "PAN",
-      "accountNumber": "4055018101463717",
-      "originalNetworkTransactionId": "{networkTransactionId-from-initial-CIT}",
-      "expiry": { "month": 5, "year": 2027 },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED",
-  "authorizationPurpose": "NO_SHOW"
-}
-```
-
-#### MRSB — Resubmission
-
-> Merchant received a decline due to insufficient funds after already shipping goods. Merchant resubmits at a later point.
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500025",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "PAN",
-      "accountNumber": "4055018101463717",
-      "originalNetworkTransactionId": "{networkTransactionId-from-initial-CIT}",
-      "expiry": { "month": 5, "year": 2027 },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED",
-  "authorizationPurpose": "RESUBMISSION"
-}
-```
-
-#### MRAU — Reauthorization
-
-> Merchant needs to reauthorize a transaction (e.g., original authorization expired due to multiple shipments on a single order).
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 10000,
-  "currency": "USD",
-  "merchantOrderNumber": "1711500026",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumberType": "PAN",
-      "accountNumber": "4055018101463717",
-      "originalNetworkTransactionId": "{networkTransactionId-from-initial-CIT}",
-      "expiry": { "month": 5, "year": 2027 },
-      "cvv": 411
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED",
-  "authorizationPurpose": "REAUTHORIZATION"
-}
-```
-
----
-
-### CIT/MIT Quick Reference Table
-
-#### Cardholder-Initiated Transactions
-
-| Use Case | `initiatorType` | `accountOnFile` | `recurringSequence` | `isAmountFinal` | Message Type |
-| --- | --- | --- | --- | --- | --- |
-| One-time purchase, not storing credentials | `CARDHOLDER` | `NOT_STORED` | — | `true` | CGEN |
-| First purchase, storing credentials | `CARDHOLDER` | `TO_BE_STORED` | — | `true` | CSTO |
-| First recurring, storing credentials | `CARDHOLDER` | `TO_BE_STORED` | `FIRST` | `true` | CREC |
-| First variable recurring (MC only) | `CARDHOLDER` | `TO_BE_STORED` | `FIRST` | — | CREV |
-| Using stored credential, one-time | `CARDHOLDER` | `STORED` | — | `true` | CUSE |
-| Stored credential, new recurring series | `CARDHOLDER` | `STORED` | `FIRST` | `true`/`false` | CREC |
-| Stored credential, subsequent recurring | `CARDHOLDER` | `STORED` | `SUBSEQUENT` | `true` | CUSE |
-| Stored credential, estimated amount | `CARDHOLDER` | `STORED` | — | `false` | CEST |
-| Installment (first) | `CARDHOLDER` | `STORED` | — | — | CINS |
-
-#### Merchant-Initiated Transactions
-
-| Use Case | `initiatorType` | `accountOnFile` | `recurringSequence` | `authorizationPurpose` | Message Type |
-| --- | --- | --- | --- | --- | --- |
-| Unscheduled charge | `MERCHANT` | `STORED` | — | — | MUSE |
-| Subsequent recurring | `MERCHANT` | `STORED` | `SUBSEQUENT` | — | MREC |
-| Variable recurring (MC only) | `MERCHANT` | `STORED` | `SUBSEQUENT` | — | MREV |
-| Delayed charge | `MERCHANT` | `STORED` | — | `DELAYED_CHARGE` | MDEL |
-| No-show | `MERCHANT` | `STORED` | — | `NO_SHOW` | MNOS |
-| Resubmission | `MERCHANT` | `STORED` | — | `RESUBMISSION` | MRSB |
-| Reauthorization | `MERCHANT` | `STORED` | — | `REAUTHORIZATION` | MRAU |
-| Incremental auth | (system) | — | — | — | MINC |
-
-### CIT/MIT Validation Rules
-
-- **Cardholder + Recurring:** `accountOnFile` cannot be `NOT_STORED` — it must be `TO_BE_STORED` or `STORED`.
-- **Merchant initiated:** `accountOnFile` must be `STORED`.
-- **Visa MIT:** `originalNetworkTransactionId` is required on the card object.
-- **Discover token MIT (MREC):** `originalNetworkTransactionId` is required.
-- **Incremental auth (MINC):** The initial authorization should be `CARDHOLDER`-initiated with `isAmountFinal: false`. The increment is sent via `PATCH /payments/{transactionId}`.
-- **Variable amount recurring (CREV/MREV):** Mastercard only. Set `recurring.isVariableAmount: true` and include `recurring.agreementId`.
-
----
-
-### Common CIT/MIT Workflows
-
-#### Workflow 1: Subscription sign-up → recurring billing
-
-``` mermaid
-sequenceDiagram
-    participant CH as Cardholder
-    participant M as Merchant
-    participant API as Online Payments API
-
-    CH->>M: Signs up for subscription
-    M->>API: POST /payments (CREC: CARDHOLDER, TO_BE_STORED, FIRST)
-    API-->>M: transactionId + networkTransactionId
-    Note over M: Store networkTransactionId for future MIT
-
-    loop Monthly billing
-        M->>API: POST /payments (MREC: MERCHANT, STORED, SUBSEQUENT + networkTransactionId)
-        API-->>M: transactionId
-    end
-```
-
-#### Workflow 2: Card on file → cardholder reuse
-
-``` mermaid
-sequenceDiagram
-    participant CH as Cardholder
-    participant M as Merchant
-    participant API as Online Payments API
-
-    CH->>M: First purchase, opts to save card
-    M->>API: POST /payments (CSTO: CARDHOLDER, TO_BE_STORED)
-    API-->>M: transactionId
-
-    CH->>M: Returns later, uses saved card
-    M->>API: POST /payments (CUSE: CARDHOLDER, STORED)
-    API-->>M: transactionId
-```
-
-#### Workflow 3: Recurring decline → cardholder re-initiates
-
-``` mermaid
-sequenceDiagram
-    participant CH as Cardholder
-    participant M as Merchant
-    participant API as Online Payments API
-
-    M->>API: POST /payments (MREC: MERCHANT, STORED, SUBSEQUENT)
-    API-->>M: Decline (insufficient funds)
-    M->>CH: Notification: card declined
-
-    Note over CH: Resolves issue with card issuer
-
-    CH->>M: Logs in, reprocesses payment
-    M->>API: POST /payments (CUSE: CARDHOLDER, STORED)
-    API-->>M: Approved
-```
-
-#### Workflow 4: Card verification → then recurring billing
-
-``` mermaid
-sequenceDiagram
-    participant CH as Cardholder
-    participant M as Merchant
-    participant API as Online Payments API
-
-    CH->>M: Signs up, adds card for future billing
-    M->>API: POST /payments (amount: 0, CARDHOLDER, TO_BE_STORED) — Verification
-    API-->>M: Verified + networkTransactionId
-    Note over M: Card verified, no funds held
-
-    loop Monthly billing
-        M->>API: POST /payments (MREC: MERCHANT, STORED, SUBSEQUENT + networkTransactionId)
-        API-->>M: transactionId
-    end
-```
-
-#### Workflow 5: Hotel stay with incremental auth
-
-``` mermaid
-sequenceDiagram
-    participant CH as Cardholder
-    participant M as Hotel
-    participant API as Online Payments API
-
-    CH->>M: Checks in
-    M->>API: POST /payments (CEST: CARDHOLDER, STORED, isAmountFinal: false)
-    API-->>M: transactionId
-
-    Note over CH: Extends stay / minibar charges
-
-    M->>API: PATCH /payments/{transactionId} { amount: 5000 } — Incremental (MINC)
-    API-->>M: Updated authorization
-
-    CH->>M: Checks out
-    M->>API: POST /payments/{transactionId}/captures — Final capture
-    API-->>M: Captured
-```
-
-#### Workflow 6: Multi-shipment with reauthorization
-
-``` mermaid
-sequenceDiagram
-    participant M as Merchant
-    participant API as Online Payments API
-
-    M->>API: POST /payments (CARDHOLDER, STORED, MANUAL capture)
-    API-->>M: transactionId + networkTransactionId
-
-    M->>API: POST /payments/{transactionId}/captures — Ship 1 (partial)
-    API-->>M: Captured
-
-    Note over M: Auth expires before final shipment
-
-    M->>API: POST /payments (MRAU: MERCHANT, STORED, REAUTHORIZATION + networkTransactionId)
-    API-->>M: New transactionId
-
-    M->>API: POST /payments/{transactionId}/captures — Ship 2 (final)
-    API-->>M: Captured
-```
-
----
-
-## Recurring Subscriptions Guide
-
-This section provides end-to-end guidance for implementing recurring subscription billing using the Online Payments API with CIT/MIT stored credentials.
-
-### Subscription Lifecycle Overview
-
-``` mermaid
-stateDiagram-v2
-    [*] --> SignUp: Cardholder subscribes
-    SignUp --> Active: Payment approved (CREC)
-    Active --> Active: Recurring charge (MREC)
-    Active --> PastDue: Charge declined
-    PastDue --> Active: Retry succeeds (MREC/MRSB)
-    PastDue --> Active: Cardholder re-initiates (CUSE)
-    PastDue --> Cancelled: Max retries exceeded
-    Active --> PlanChange: Cardholder upgrades/downgrades
-    PlanChange --> Active: New amount applied (MREC)
-    Active --> Cancelled: Cardholder cancels
-    Cancelled --> [*]
-```
-
-### Step 1: Initial Subscription Sign-Up (CREC)
-
-When a cardholder subscribes, process the first payment as a **cardholder-initiated, first-in-recurring-series** transaction. This stores the credential and establishes the recurring relationship with the card networks.
-
-```http
-POST /payments
-Content-Type: application/json
-Authorization: Bearer {access_token}
-request-id: {unique-uuid}
-merchant-id: {your-merchant-id}
-```
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 999,
-  "currency": "USD",
-  "merchantOrderNumber": "SUB-20260327-001",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "4777779999999990",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      }
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "TO_BE_STORED",
-  "recurring": {
-    "recurringSequence": "FIRST"
-  },
-  "isAmountFinal": true
-}
-```
-
-**Critical:** From the response, persist these values for all future merchant-initiated charges:
-
-- `transactionId` — reference for this transaction
-- `paymentMethodType.card.networkResponse.networkTransactionId` — **required for Visa MIT**, recommended for all networks
-
-### Step 2: Subsequent Recurring Charges (MREC)
-
-Each billing cycle, the merchant system processes the charge without cardholder interaction. This is a **merchant-initiated, subsequent recurring** transaction.
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 999,
-  "currency": "USD",
-  "merchantOrderNumber": "SUB-20260427-001",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "4777779999999990",
-      "originalNetworkTransactionId": "{networkTransactionId-from-step-1}",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      }
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED",
-  "recurring": {
-    "recurringSequence": "SUBSEQUENT"
-  },
-  "isAmountFinal": true
-}
-```
-
-> **Visa & Discover tokens:** `originalNetworkTransactionId` is required. For other networks it is optional but recommended.
-
-### Step 3: Handling Declines and Retries
-
-When a recurring charge is declined, you have two recovery paths:
-
-#### Option A: Merchant resubmits later (MRSB)
-
-If goods/services have already been delivered and the decline was due to insufficient funds, the merchant may resubmit:
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 999,
-  "currency": "USD",
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED",
-  "authorizationPurpose": "RESUBMISSION",
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "4777779999999990",
-      "originalNetworkTransactionId": "{networkTransactionId-from-step-1}",
-      "expiry": { "month": 5, "year": 2027 }
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  }
-}
-```
-
-#### Option B: Cardholder resolves and re-initiates (CUSE)
-
-Notify the cardholder of the decline. After they resolve the issue with their issuer and log back in, process as a **cardholder-initiated stored credential** transaction:
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 999,
-  "currency": "USD",
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "STORED",
-  "isAmountFinal": true,
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "4777779999999990",
-      "expiry": { "month": 5, "year": 2027 }
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  }
-}
-```
-
-> **Note:** After a successful CUSE recovery, subsequent recurring charges continue as MREC using the same `originalNetworkTransactionId` from the original sign-up.
-
-#### Recommended retry strategy
-
-``` mermaid
-flowchart TD
-    A["MREC charge declined"] --> B["Wait & retry MREC\n(e.g., 3 days later)"]
-    B -->|Approved| C["Resume normal billing"]
-    B -->|Declined again| D["Notify cardholder"]
-    D --> E{Cardholder resolves?}
-    E -->|Yes — logs in| F["Process as CUSE"]
-    F --> C
-    E -->|No response| G["Retry MRSB\n(if goods already delivered)"]
-    G -->|Approved| C
-    G -->|Declined| H["Suspend / cancel subscription"]
-```
-
-### Variable-Amount Subscriptions (Mastercard CREV → MREV)
-
-For subscriptions where the billing amount changes each cycle (e.g., usage-based billing, utilities), Mastercard requires specific variable-amount recurring indicators.
-
-**Step 1 — Sign-up (CREV):**
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 8500,
-  "currency": "USD",
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "TO_BE_STORED",
-  "recurring": {
-    "recurringSequence": "FIRST",
-    "agreementId": "UTIL-AGR-78945",
-    "isVariableAmount": true
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "5454545454545454",
-      "expiry": { "month": 5, "year": 2027 }
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  }
-}
-```
-
-**Step 2 — Subsequent variable charges (MREV):**
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 9200,
-  "currency": "USD",
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED",
-  "recurring": {
-    "recurringSequence": "SUBSEQUENT",
-    "agreementId": "UTIL-AGR-78945",
-    "isVariableAmount": true
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "5454545454545454",
-      "expiry": { "month": 5, "year": 2027 }
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  }
-}
-```
-
-> **Important:** `agreementId` must be the same across the entire recurring series. `isVariableAmount: true` is required for both the initial (CREV) and subsequent (MREV) transactions. This flow is Mastercard only.
-
-### Subscription with Card Verification First
-
-Some merchants verify the card without charging at sign-up, then begin recurring billing later. This is common for free trials.
-
-``` mermaid
-sequenceDiagram
-    participant CH as Cardholder
-    participant M as Merchant
-    participant API as Online Payments API
-
-    CH->>M: Starts free trial, enters card
-    M->>API: POST /payments (amount: 0, CARDHOLDER, TO_BE_STORED, FIRST)
-    API-->>M: Verified + networkTransactionId
-    Note over M: No funds held — card validated only
-
-    Note over M: Free trial period elapses
-
-    M->>API: POST /payments (MREC: MERCHANT, STORED, SUBSEQUENT + networkTransactionId)
-    API-->>M: First billable charge approved
-
-    loop Ongoing billing
-        M->>API: POST /payments (MREC)
-        API-->>M: Approved
-    end
-```
-
-**Verification request** (zero-amount authorization):
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 0,
-  "currency": "USD",
-  "merchantOrderNumber": "TRIAL-20260327-001",
-  "merchant": {
-    "merchantSoftware": {
-      "companyName": "Your Company",
-      "productName": "Your Product",
-      "version": "2.0"
-    }
-  },
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "4777779999999990",
-      "expiry": {
-        "month": 5,
-        "year": 2027
-      }
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  },
-  "initiatorType": "CARDHOLDER",
-  "accountOnFile": "TO_BE_STORED",
-  "recurring": {
-    "recurringSequence": "FIRST"
-  }
-}
-```
-
-### Plan Changes (Upgrade / Downgrade)
-
-When a cardholder changes their subscription plan:
-
-- If the cardholder is **logged in and actively making the change**, the next charge at the new amount is a **CUSE** (cardholder-initiated, stored credential).
-- All subsequent automated charges at the new amount continue as **MREC** (merchant-initiated, subsequent recurring).
-- The `originalNetworkTransactionId` from the original sign-up continues to be used.
-
-``` mermaid
-sequenceDiagram
-    participant CH as Cardholder
-    participant M as Merchant
-    participant API as Online Payments API
-
-    Note over CH, M: Currently on $9.99/month plan
-
-    CH->>M: Upgrades to $19.99/month plan
-    M->>API: POST /payments (CUSE: CARDHOLDER, STORED, amount: 1999)
-    API-->>M: Approved (prorated or full new amount)
-
-    loop Future billing at new rate
-        M->>API: POST /payments (MREC: MERCHANT, STORED, SUBSEQUENT, amount: 1999)
-        API-->>M: Approved
-    end
-```
-
-### Delayed Recurring Charge (MDEL)
-
-If a cardholder requests to delay their next billing (e.g., "pause my subscription for a week"), the merchant processes the delayed charge when ready:
-
-```json
-{
-  "captureMethod": "NOW",
-  "amount": 999,
-  "currency": "USD",
-  "initiatorType": "MERCHANT",
-  "accountOnFile": "STORED",
-  "authorizationPurpose": "DELAYED_CHARGE",
-  "paymentMethodType": {
-    "card": {
-      "accountNumber": "4777779999999990",
-      "originalNetworkTransactionId": "{networkTransactionId-from-sign-up}",
-      "expiry": { "month": 5, "year": 2027 }
-    }
-  },
-  "accountHolder": {
-    "fullName": "Jane Doe",
-    "billingAddress": {
-      "line1": "123 Main Street",
-      "city": "Tampa",
-      "state": "FL",
-      "postalCode": "33626"
-    }
-  }
-}
-```
-
-### Recurring Subscription Field Reference
-
-| Scenario | `initiatorType` | `accountOnFile` | `recurringSequence` | `isVariableAmount` | `authorizationPurpose` | Type |
-| --- | --- | --- | --- | --- | --- | --- |
-| Sign-up (first charge) | `CARDHOLDER` | `TO_BE_STORED` | `FIRST` | — | — | CREC |
-| Sign-up (variable, MC) | `CARDHOLDER` | `TO_BE_STORED` | `FIRST` | `true` | — | CREV |
-| Sign-up (card on file exists) | `CARDHOLDER` | `STORED` | `FIRST` | — | — | CREC |
-| Verification only (free trial) | `CARDHOLDER` | `TO_BE_STORED` | `FIRST` | — | — | CREC |
-| Automated recurring charge | `MERCHANT` | `STORED` | `SUBSEQUENT` | — | — | MREC |
-| Automated variable charge (MC) | `MERCHANT` | `STORED` | `SUBSEQUENT` | `true` | — | MREV |
-| Cardholder re-initiates after decline | `CARDHOLDER` | `STORED` | — | — | — | CUSE |
-| Merchant resubmits after decline | `MERCHANT` | `STORED` | — | — | `RESUBMISSION` | MRSB |
-| Cardholder upgrades/downgrades plan | `CARDHOLDER` | `STORED` | — | — | — | CUSE |
-| Merchant delays billing at cardholder request | `MERCHANT` | `STORED` | — | — | `DELAYED_CHARGE` | MDEL |
+| [01 Pinless Debit - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/01%20US%20PINless%20Debit/01%20Pinless%20Debit%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [02 Pinless Debit - Capture (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/01%20US%20PINless%20Debit/02%20Pinless%20Debit%20-%20Capture%20%28Full%29.bru) | POST | `{{online_url}}/payments/{{authTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 02 US Health Benefit Cards](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/02%20US%20Health%20Benefit%20Cards)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 HSA - Auth-Capture (IIAS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/02%20US%20Health%20Benefit%20Cards/01%20HSA%20-%20Auth-Capture%20%28IIAS%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / 00 Runbook / 03 Descriptors & Sub-Merchant Data](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/03%20Descriptors%20%26%20Sub-Merchant%20Data)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 Soft & Sub Merchant - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/03%20Descriptors%20%26%20Sub-Merchant%20Data/01%20Soft%20%26%20Sub%20Merchant%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [02 Soft & Sub Merchant - Capture (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/03%20Descriptors%20%26%20Sub-Merchant%20Data/02%20Soft%20%26%20Sub%20Merchant%20-%20Capture%20%28Full%29.bru) | POST | `{{online_url}}/payments/{{authTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 04 ACH](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/04%20ACH)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 ACH-ECP - Auth-Capture (Now)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/04%20ACH/01%20ACH-ECP%20-%20Auth-Capture%20%28Now%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / 00 Runbook / 05 Google Pay](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/05%20Google%20Pay)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 Google Pay - Auth-Capture (Bundle)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/05%20Google%20Pay/01%20Google%20Pay%20-%20Auth-Capture%20%28Bundle%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / 00 Runbook / 06 Alternate MOPs / 06 Klarna](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 Klarna - Auth (LPM)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/01%20Klarna%20-%20Auth%20%28LPM%29.bru) | POST | `{{online_url}}/payments` |
+| [02 Klarna - Get Transaction (Auth)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/02%20Klarna%20-%20Get%20Transaction%20%28Auth%29.bru) | GET | `{{online_url}}/payments/{{authTransactionId}}` |
+| [03 Klarna - Auth-Capture (LPM)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/03%20Klarna%20-%20Auth-Capture%20%28LPM%29.bru) | POST | `{{online_url}}/payments` |
+| [04 Klarna - Get Transaction (Auth-Capture)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/04%20Klarna%20-%20Get%20Transaction%20%28Auth-Capture%29.bru) | GET | `{{online_url}}/payments/{{authTransactionId}}` |
+| [05 Auth-Capture (Delayed)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/05%20Auth-Capture%20%28Delayed%29.bru) | POST | `{{online_url}}/payments` |
+| [06 Capture (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/06%20Capture%20%28Full%29.bru) | POST | `{{online_url}}/payments/{{LPMtransactionId}}/captures` |
+| [07 Capture (Multi)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/07%20Capture%20%28Multi%29.bru) | POST | `{{online_url}}/payments/{{LPMtransactionId}}/captures` |
+| [08 Capture (Partial)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/08%20Capture%20%28Partial%29.bru) | POST | `{{online_url}}/payments/{{LPMtransactionId}}/captures` |
+| [09 Get transaction by request id](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/09%20Get%20transaction%20by%20request%20id.bru) | GET | `{{online_url}}/payments?requestIdentifier={{authLPMRequestId}}` |
+| [10 Multi-Capture 1 of 3](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/10%20Multi-Capture%201%20of%203.bru) | POST | `{{online_url}}/payments/{{LPMtransactionId}}/captures` |
+| [11 Multi-Capture 2 of 3](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/11%20Multi-Capture%202%20of%203.bru) | POST | `{{online_url}}/payments/{{LPMtransactionId}}/captures` |
+| [12 Multi-Capture 3 of 3 (Final)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/12%20Multi-Capture%203%20of%203%20%28Final%29.bru) | POST | `{{online_url}}/payments/{{LPMtransactionId}}/captures` |
+| [13 Refund - Full](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/13%20Refund%20-%20Full.bru) | POST | `{{online_url}}/refunds` |
+| [14 Refund - Partial](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/14%20Refund%20-%20Partial.bru) | POST | `{{online_url}}/refunds` |
+| [15 Void (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/15%20Void%20%28Full%29.bru) | PATCH | `{{online_url}}/payments/{{LPMtransactionId}}` |
+| [16 Void (Partial)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/06%20Klarna/16%20Void%20%28Partial%29.bru) | PATCH | `{{online_url}}/payments/{{LPMtransactionId}}` |
+
+### [Online Payments / 00 Runbook / 06 Alternate MOPs / 07 PayPal](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/07%20PayPal)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 PayPal - Auth (LPM)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/07%20PayPal/01%20PayPal%20-%20Auth%20%28LPM%29.bru) | POST | `{{online_url}}/payments` |
+| [02 PayPal - Get Transaction (Auth)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/07%20PayPal/02%20PayPal%20-%20Get%20Transaction%20%28Auth%29.bru) | GET | `{{online_url}}/payments/{{authTransactionId}}` |
+
+### [Online Payments / 00 Runbook / 06 Alternate MOPs / 08 Affirm](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/01%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [02 Auth-Capture (Delayed)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/02%20Auth-Capture%20%28Delayed%29.bru) | POST | `{{online_url}}/payments` |
+| [03 Auth-Capture (Now)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/03%20Auth-Capture%20%28Now%29.bru) | POST | `{{online_url}}/payments` |
+| [04 Capture (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/04%20Capture%20%28Full%29.bru) | POST | `{{online_url}}/payments/{{LPMtransactionId}}/captures` |
+| [05 Capture (Multi)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/05%20Capture%20%28Multi%29.bru) | POST | `{{online_url}}/payments/{{LPMtransactionId}}/captures` |
+| [06 Capture (Partial)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/06%20Capture%20%28Partial%29.bru) | POST | `{{online_url}}/payments/{{LPMtransactionId}}/captures` |
+| [07 Get transaction by request id](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/07%20Get%20transaction%20by%20request%20id.bru) | GET | `{{online_url}}/payments?requestIdentifier={{authLPMRequestId}}` |
+| [08 Get transaction by transaction Id](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/08%20Get%20transaction%20by%20transaction%20Id.bru) | GET | `{{online_url}}/payments/{{LPMtransactionId}}` |
+| [09 Multi-Capture 1 of 3](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/09%20Multi-Capture%201%20of%203.bru) | POST | `{{online_url}}/payments/{{LPMtransactionId}}/captures` |
+| [10 Multi-Capture 2 of 3](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/10%20Multi-Capture%202%20of%203.bru) | POST | `{{online_url}}/payments/{{LPMtransactionId}}/captures` |
+| [11 Multi-Capture 3 of 3 (Final)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/11%20Multi-Capture%203%20of%203%20%28Final%29.bru) | POST | `{{online_url}}/payments/{{LPMtransactionId}}/captures` |
+| [12 Refund - Full](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/12%20Refund%20-%20Full.bru) | POST | `{{online_url}}/refunds` |
+| [13 Refund - Partial](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/13%20Refund%20-%20Partial.bru) | POST | `{{online_url}}/refunds` |
+| [14 Void (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/14%20Void%20%28Full%29.bru) | PATCH | `{{online_url}}/payments/{{LPMtransactionId}}` |
+| [15 Void (Partial)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/06%20Alternate%20MOPs/08%20Affirm/15%20Void%20%28Partial%29.bru) | PATCH | `{{online_url}}/payments/{{LPMtransactionId}}` |
+
+### [Online Payments / 00 Runbook / 08 Paze](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/08%20Paze)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 Paze - Auth-Capture (Bundle)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/08%20Paze/01%20Paze%20-%20Auth-Capture%20%28Bundle%29.bru) | POST | `{{online_url}}/payments` |
+| [02 Paze - Auth-Capture (CDPT)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/08%20Paze/02%20Paze%20-%20Auth-Capture%20%28CDPT%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / 00 Runbook / 09 SEPA](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/09%20SEPA)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 SEPA - Auth-Capture (Now)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/09%20SEPA/01%20SEPA%20-%20Auth-Capture%20%28Now%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / 00 Runbook / 10 3-D Secure](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/10%203-D%20Secure)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 3DS - Auth-Capture (Passthrough)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/10%203-D%20Secure/01%203DS%20-%20Auth-Capture%20%28Passthrough%29.bru) | POST | `{{online_url}}/payments` |
+| [02 3DS - Auth-Capture (Orchestrated)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/10%203-D%20Secure/02%203DS%20-%20Auth-Capture%20%28Orchestrated%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / 00 Runbook / 11 Consumer Profile Management](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/11%20Consumer%20Profile%20Management)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 Card - Auth (Create Profile)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/11%20Consumer%20Profile%20Management/01%20Card%20-%20Auth%20%28Create%20Profile%29.bru) | POST | `{{online_url}}/payments` |
+| [02 Card - Auth (Use Profile)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/11%20Consumer%20Profile%20Management/02%20Card%20-%20Auth%20%28Use%20Profile%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / 00 Runbook / 12 Encryption](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/12%20Encryption)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 PIE - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/12%20Encryption/01%20PIE%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [02 PIE - Capture (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/12%20Encryption/02%20PIE%20-%20Capture%20%28Full%29.bru) | POST | `{{online_url}}/payments/{{authTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 13 AUD Card](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/13%20AUD%20Card)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 AUD - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/13%20AUD%20Card/01%20AUD%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [02 AUD - Void (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/13%20AUD%20Card/02%20AUD%20-%20Void%20%28Full%29.bru) | PATCH | `{{online_url}}/payments/{{authTransactionId}}` |
+
+### [Online Payments / 00 Runbook / 14 Tokenization](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/14%20Tokenization)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 Card - Auth (Safetech Token)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/14%20Tokenization/01%20Card%20-%20Auth%20%28Safetech%20Token%29.bru) | POST | `{{online_url}}/payments` |
+| [02 Card - Capture (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/14%20Tokenization/02%20Card%20-%20Capture%20%28Full%29.bru) | POST | `{{online_url}}/payments/{{authTransactionId}}/captures` |
+| [03 ACH-ECP - Auth-Capture (Safetech Token)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/14%20Tokenization/03%20ACH-ECP%20-%20Auth-Capture%20%28Safetech%20Token%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / 00 Runbook / 15 Authorize and Capture a Payment](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 Card - Auth-Capture (Now)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/01%20Card%20-%20Auth-Capture%20%28Now%29.bru) | POST | `{{online_url}}/payments` |
+| [02 Card - Auth-Capture (Delayed)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/02%20Card%20-%20Auth-Capture%20%28Delayed%29.bru) | POST | `{{online_url}}/payments` |
+| [03 Card - Auth (Partial)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/03%20Card%20-%20Auth%20%28Partial%29.bru) | POST | `{{online_url}}/payments` |
+| [04 Card - Capture (Multi 1 of 2)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/04%20Card%20-%20Capture%20%28Multi%201%20of%202%29.bru) | POST | `{{online_url}}/payments/{{authTransactionId}}/captures` |
+| [05 Card - Capture (Multi 2 of 2)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/05%20Card%20-%20Capture%20%28Multi%202%20of%202%29.bru) | POST | `{{online_url}}/payments/{{authTransactionId}}/captures` |
+| [06 Card - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/06%20Card%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [07 Card - Capture (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/07%20Card%20-%20Capture%20%28Full%29.bru) | POST | `{{online_url}}/payments/{{authTransactionId}}/captures` |
+| [08 Card - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/08%20Card%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [09 Card - Capture (Partial)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/09%20Card%20-%20Capture%20%28Partial%29.bru) | POST | `{{online_url}}/payments/{{authTransactionId}}/captures` |
+| [10 Card - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/10%20Card%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [11 Card - Reauth](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/11%20Card%20-%20Reauth.bru) | PATCH | `{{online_url}}/payments/{{authTransactionId}}` |
+| [12 Card - Capture (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/12%20Card%20-%20Capture%20%28Full%29.bru) | POST | `{{online_url}}/payments/{{authTransactionId}}/captures` |
+| [13 Card - Auth-Capture (Partial Auth Support)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/13%20Card%20-%20Auth-Capture%20%28Partial%20Auth%20Support%29.bru) | POST | `{{online_url}}/payments` |
+| [14 Auth (Pinless Debit IM)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/14%20Auth%20%28Pinless%20Debit%20IM%29.bru) | POST | `{{online_url}}/payments` |
+| [15 Auth-Capture (ACH-ECP)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/15%20Auth-Capture%20%28ACH-ECP%29.bru) | POST | `{{online_url}}/payments` |
+| [16 Auth-Capture (Apple Pay Bundle)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/15%20Authorize%20and%20Capture%20a%20Payment/16%20Auth-Capture%20%28Apple%20Pay%20Bundle%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / 00 Runbook / 16 Refund a Payment](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/16%20Refund%20a%20Payment)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 Card - Auth-Capture (Now)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/16%20Refund%20a%20Payment/01%20Card%20-%20Auth-Capture%20%28Now%29.bru) | POST | `{{online_url}}/payments` |
+| [02 Card - Refund via Transaction ID](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/16%20Refund%20a%20Payment/02%20Card%20-%20Refund%20via%20Transaction%20ID.bru) | POST | `{{online_url}}/refunds` |
+| [03 Card - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/16%20Refund%20a%20Payment/03%20Card%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [04 Card - Capture (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/16%20Refund%20a%20Payment/04%20Card%20-%20Capture%20%28Full%29.bru) | POST | `{{online_url}}/payments/{{authTransactionId}}/captures` |
+| [05 Card - Refund via Transaction ID](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/16%20Refund%20a%20Payment/05%20Card%20-%20Refund%20via%20Transaction%20ID.bru) | POST | `{{online_url}}/refunds` |
+| [06 Card - Auth-Capture (Now)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/16%20Refund%20a%20Payment/06%20Card%20-%20Auth-Capture%20%28Now%29.bru) | POST | `{{online_url}}/payments` |
+| [07 Card - Refund via Card Number](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/16%20Refund%20a%20Payment/07%20Card%20-%20Refund%20via%20Card%20Number.bru) | POST | `{{online_url}}/refunds` |
+| [08 Card - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/16%20Refund%20a%20Payment/08%20Card%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [09 Card - Capture (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/16%20Refund%20a%20Payment/09%20Card%20-%20Capture%20%28Full%29.bru) | POST | `{{online_url}}/payments/{{transactionId}}/captures` |
+| [10 Refund-Auth-Capture](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/16%20Refund%20a%20Payment/10%20Refund-Auth-Capture.bru) | POST | `{{online_url}}/refunds/{{transactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 17 Update a Payment](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/17%20Update%20a%20Payment)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 Card - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/17%20Update%20a%20Payment/01%20Card%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [02 Card - Incremental Auth](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/17%20Update%20a%20Payment/02%20Card%20-%20Incremental%20Auth.bru) | PATCH | `{{online_url}}/payments/{{authTransactionId}}` |
+| [03 Card - Capture (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/17%20Update%20a%20Payment/03%20Card%20-%20Capture%20%28Full%29.bru) | POST | `{{online_url}}/payments/{{authTransactionId}}/captures` |
+| [04 Card - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/17%20Update%20a%20Payment/04%20Card%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [05 Card - Void (Partial)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/17%20Update%20a%20Payment/05%20Card%20-%20Void%20%28Partial%29.bru) | PATCH | `{{online_url}}/payments/{{authTransactionId}}` |
+| [06 Card - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/17%20Update%20a%20Payment/06%20Card%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [07 Card - Void (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/17%20Update%20a%20Payment/07%20Card%20-%20Void%20%28Full%29.bru) | PATCH | `{{online_url}}/payments/{{authTransactionId}}` |
+
+### [Online Payments / 00 Runbook / 18 Obtain a Fraud Score](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/18%20Obtain%20a%20Fraud%20Score)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 Card - Safetech Fraud Check](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/18%20Obtain%20a%20Fraud%20Score/01%20Card%20-%20Safetech%20Fraud%20Check.bru) | POST | `{{online_url}}/fraudcheck` |
+| [02 Card - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/18%20Obtain%20a%20Fraud%20Score/02%20Card%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [03 Card - Capture (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/18%20Obtain%20a%20Fraud%20Score/03%20Card%20-%20Capture%20%28Full%29.bru) | POST | `{{online_url}}/payments/{{authTransactionId}}/captures` |
+| [04 Card - Safetech Fraud Check](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/18%20Obtain%20a%20Fraud%20Score/04%20Card%20-%20Safetech%20Fraud%20Check.bru) | POST | `{{online_url}}/fraudcheck` |
+| [05 Card - Auth-Capture (Now)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/18%20Obtain%20a%20Fraud%20Score/05%20Card%20-%20Auth-Capture%20%28Now%29.bru) | POST | `{{online_url}}/payments` |
+| [06 Auth (Manual) (Fraud Check Negative)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/18%20Obtain%20a%20Fraud%20Score/06%20Auth%20%28Manual%29%20%28Fraud%20Check%20Negative%29.bru) | POST | `{{online_url}}/payments` |
+| [07 Auth (Manual) (Fraud Check)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/18%20Obtain%20a%20Fraud%20Score/07%20Auth%20%28Manual%29%20%28Fraud%20Check%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / Level 2 and Level 3](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/Level%202%20and%20Level%203)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [Auth-Capture (Level2 AX)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Level%202%20and%20Level%203/Auth-Capture%20%28Level2%20AX%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (Level2 DI & DC)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Level%202%20and%20Level%203/Auth-Capture%20%28Level2%20DI%20%26%20DC%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (Level2 MC)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Level%202%20and%20Level%203/Auth-Capture%20%28Level2%20MC%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (Level2 VI)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Level%202%20and%20Level%203/Auth-Capture%20%28Level2%20VI%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (Level3 AX)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Level%202%20and%20Level%203/Auth-Capture%20%28Level3%20AX%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (Level3 DI & DC)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Level%202%20and%20Level%203/Auth-Capture%20%28Level3%20DI%20%26%20DC%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (Level3 MC)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Level%202%20and%20Level%203/Auth-Capture%20%28Level3%20MC%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (Level3 VI)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Level%202%20and%20Level%203/Auth-Capture%20%28Level3%20VI%29.bru) | POST | `{{online_url}}/payments` |
+| [Capture (with L3)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Level%202%20and%20Level%203/Capture%20%28with%20L3%29.bru) | POST | `{{online_url}}/payments/{{transactionId}}/captures` |
+
+### [Online Payments / RTAU](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/RTAU)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [Auth-Capture (RTAU CONTACT_CARDHOLDER)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/RTAU/Auth-Capture%20%28RTAU%20CONTACT_CARDHOLDER%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (RTAU Closed Account)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/RTAU/Auth-Capture%20%28RTAU%20Closed%20Account%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (RTAU Match No Update)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/RTAU/Auth-Capture%20%28RTAU%20Match%20No%20Update%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (RTAU NEW_ACCOUNT_AND_EXPIRY)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/RTAU/Auth-Capture%20%28RTAU%20NEW_ACCOUNT_AND_EXPIRY%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (RTAU New Account)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/RTAU/Auth-Capture%20%28RTAU%20New%20Account%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (RTAU New Expiry)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/RTAU/Auth-Capture%20%28RTAU%20New%20Expiry%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture Using ST (RTAU New Account)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/RTAU/Auth-Capture%20Using%20ST%20%28RTAU%20New%20Account%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / CB MOP](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [Auth (CB MOP)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Auth%20%28CB%20MOP%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (CB MOP 3DS) (CREC + 3DS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Auth-Capture%20%28CB%20MOP%203DS%29%20%28CREC%20%2B%203DS%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (CB MOP 3DS) (CREV + 3DS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Auth-Capture%20%28CB%20MOP%203DS%29%20%28CREV%20%2B%203DS%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (CB MOP 3DS) (MREC + 3DS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Auth-Capture%20%28CB%20MOP%203DS%29%20%28MREC%20%2B%203DS%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (CB MOP 3DS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Auth-Capture%20%28CB%20MOP%203DS%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (CB MOP CIT)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Auth-Capture%20%28CB%20MOP%20CIT%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (CB MOP MIT) (MREV + 3DS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Auth-Capture%20%28CB%20MOP%20MIT%29%20%28MREV%20%2B%203DS%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (CB MOP MIT)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Auth-Capture%20%28CB%20MOP%20MIT%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (CB MOP MOTO)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Auth-Capture%20%28CB%20MOP%20MOTO%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (CB MOP) Negative Trigger](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Auth-Capture%20%28CB%20MOP%29%20Negative%20Trigger.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture (CB MOP)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Auth-Capture%20%28CB%20MOP%29.bru) | POST | `{{online_url}}/payments` |
+| [Refund (CB MOP)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Refund%20%28CB%20MOP%29.bru) | POST | `{{online_url}}/refunds` |
+| [Standalone Refund (CB MOP)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Standalone%20Refund%20%28CB%20MOP%29.bru) | POST | `{{online_url}}/refunds` |
+| [Verifications (CB MOP 3DS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Verifications%20%28CB%20MOP%203DS%29.bru) | POST | `{{online_url}}/verifications` |
+| [Void (CB MOP)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CB%20MOP/Void%20%28CB%20MOP%29.bru) | PATCH | `{{online_url}}/payments/{{transactionId}}` |
+
+### [Online Payments / Network & Device Tokens](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/Network%20%26%20Device%20Tokens)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [Auth-Capture Device Token CIT (AX)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Network%20%26%20Device%20Tokens/Auth-Capture%20Device%20Token%20CIT%20%28AX%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture Device Token MIT (AX)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Network%20%26%20Device%20Tokens/Auth-Capture%20Device%20Token%20MIT%20%28AX%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture Device Token MIT RC (AX)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Network%20%26%20Device%20Tokens/Auth-Capture%20Device%20Token%20MIT%20RC%20%28AX%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture Network Token CIT (AX)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Network%20%26%20Device%20Tokens/Auth-Capture%20Network%20Token%20CIT%20%28AX%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture Network Token CIT (MC)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Network%20%26%20Device%20Tokens/Auth-Capture%20Network%20Token%20CIT%20%28MC%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture Network Token CIT (VI)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Network%20%26%20Device%20Tokens/Auth-Capture%20Network%20Token%20CIT%20%28VI%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture Network Token MIT (AX)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Network%20%26%20Device%20Tokens/Auth-Capture%20Network%20Token%20MIT%20%28AX%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture Network Token MIT (MC)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Network%20%26%20Device%20Tokens/Auth-Capture%20Network%20Token%20MIT%20%28MC%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture Network Token MIT (VI)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Network%20%26%20Device%20Tokens/Auth-Capture%20Network%20Token%20MIT%20%28VI%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture Network Token MIT RC (AX)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Network%20%26%20Device%20Tokens/Auth-Capture%20Network%20Token%20MIT%20RC%20%28AX%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture Network Token MIT RC (MC)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Network%20%26%20Device%20Tokens/Auth-Capture%20Network%20Token%20MIT%20RC%20%28MC%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture Network Token MIT RC (VI)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/Network%20%26%20Device%20Tokens/Auth-Capture%20Network%20Token%20MIT%20RC%20%28VI%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / LPMs](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/LPMs)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [Auth LPM (AliPay)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/LPMs/Auth%20LPM%20%28AliPay%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth LPM (Ideal)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/LPMs/Auth%20LPM%20%28Ideal%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth LPM (Trustly)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/LPMs/Auth%20LPM%20%28Trustly%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth LPM (WeChat)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/LPMs/Auth%20LPM%20%28WeChat%29.bru) | POST | `{{online_url}}/payments` |
+| [Get transaction by request id](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/LPMs/Get%20transaction%20by%20request%20id.bru) | GET | `{{online_url}}/payments?requestIdentifier={{authLPMRequestId}}` |
+| [Get transaction by transaction Id](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/LPMs/Get%20transaction%20by%20transaction%20Id.bru) | GET | `{{online_url}}/payments/{{LPMtransactionId}}` |
+
+### [Online Payments / CIT-MIT](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [Auth CIT (CEST)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth%20CIT%20%28CEST%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture CIT (CGEN)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20CIT%20%28CGEN%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture CIT (CINS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20CIT%20%28CINS%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture CIT (CREC)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20CIT%20%28CREC%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture CIT (CREV)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20CIT%20%28CREV%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture CIT (CSTO)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20CIT%20%28CSTO%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture CIT (CUSE)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20CIT%20%28CUSE%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture MIT (MDEL)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20MIT%20%28MDEL%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture MIT (MINS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20MIT%20%28MINS%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture MIT (MNOS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20MIT%20%28MNOS%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture MIT (MRAU)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20MIT%20%28MRAU%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture MIT (MREC)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20MIT%20%28MREC%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture MIT (MREV)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20MIT%20%28MREV%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture MIT (MRSB)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20MIT%20%28MRSB%29.bru) | POST | `{{online_url}}/payments` |
+| [Auth-Capture MIT (MUSE)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/Auth-Capture%20MIT%20%28MUSE%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / CIT-MIT / MC-TLID / Auth MIT](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Auth%20MIT)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Auth-Capture CIT (CSTO)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Auth%20MIT/01%20-%20Auth-Capture%20CIT%20%28CSTO%29.bru) | POST | `{{online_url}}/payments` |
+| [02 - Auth-Capture MIT (MDEL)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Auth%20MIT/02%20-%20Auth-Capture%20MIT%20%28MDEL%29.bru) | POST | `{{online_url}}/payments` |
+| [03 - Auth-Capture MIT (MNOS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Auth%20MIT/03%20-%20Auth-Capture%20MIT%20%28MNOS%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Auth-Capture MIT (MRSB)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Auth%20MIT/04%20-%20Auth-Capture%20MIT%20%28MRSB%29.bru) | POST | `{{online_url}}/payments` |
+| [05 - Auth-Capture MIT (MRAU)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Auth%20MIT/05%20-%20Auth-Capture%20MIT%20%28MRAU%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / CIT-MIT / MC-TLID / Consumer Profile CIT to MIT](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Consumer%20Profile%20CIT%20to%20MIT)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Auth-Capture CIT (Consumer Profile Create)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Consumer%20Profile%20CIT%20to%20MIT/01%20-%20Auth-Capture%20CIT%20%28Consumer%20Profile%20Create%29.bru) | POST | `{{online_url}}/payments` |
+| [02 - Auth-Capture MIT (MUSE) Use Consumer Profile](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Consumer%20Profile%20CIT%20to%20MIT/02%20-%20Auth-Capture%20MIT%20%28MUSE%29%20Use%20Consumer%20Profile.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / CIT-MIT / MC-TLID / Installment CINS to MINS](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Installment%20CINS%20to%20MINS)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Auth-Capture CIT (CINS) 1 of 3](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Installment%20CINS%20to%20MINS/01%20-%20Auth-Capture%20CIT%20%28CINS%29%201%20of%203.bru) | POST | `{{online_url}}/payments` |
+| [02 - Auth-Capture MIT (MINS) 2 of 3](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Installment%20CINS%20to%20MINS/02%20-%20Auth-Capture%20MIT%20%28MINS%29%202%20of%203.bru) | POST | `{{online_url}}/payments` |
+| [03 - Auth-Capture MIT (MINS) 3 of 3 Final](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Installment%20CINS%20to%20MINS/03%20-%20Auth-Capture%20MIT%20%28MINS%29%203%20of%203%20Final.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / CIT-MIT / MC-TLID / Negative Cases](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Negative%20Cases)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Auth-Capture CIT (CSTO)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Negative%20Cases/01%20-%20Auth-Capture%20CIT%20%28CSTO%29.bru) | POST | `{{online_url}}/payments` |
+| [02 - MIT (MUSE) Missing originalTransactionLinkId](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Negative%20Cases/02%20-%20MIT%20%28MUSE%29%20Missing%20originalTransactionLinkId.bru) | POST | `{{online_url}}/payments` |
+| [03 - MIT (MUSE) Malformed originalTransactionLinkId](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Negative%20Cases/03%20-%20MIT%20%28MUSE%29%20Malformed%20originalTransactionLinkId.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / CIT-MIT / MC-TLID / Recurring Fixed CREC to MREC](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Recurring%20Fixed%20CREC%20to%20MREC)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Auth-Capture CIT (CREC)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Recurring%20Fixed%20CREC%20to%20MREC/01%20-%20Auth-Capture%20CIT%20%28CREC%29.bru) | POST | `{{online_url}}/payments` |
+| [02 - Auth-Capture MIT (MREC)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Recurring%20Fixed%20CREC%20to%20MREC/02%20-%20Auth-Capture%20MIT%20%28MREC%29.bru) | POST | `{{online_url}}/payments` |
+| [03 - Auth-Capture MIT (MREC) Next Cycle](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Recurring%20Fixed%20CREC%20to%20MREC/03%20-%20Auth-Capture%20MIT%20%28MREC%29%20Next%20Cycle.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / CIT-MIT / MC-TLID / Recurring Variable MC Only CREV to MREV](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Recurring%20Variable%20MC%20Only%20CREV%20to%20MREV)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Auth-Capture CIT (CREV)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Recurring%20Variable%20MC%20Only%20CREV%20to%20MREV/01%20-%20Auth-Capture%20CIT%20%28CREV%29.bru) | POST | `{{online_url}}/payments` |
+| [02 - Auth-Capture MIT (MREV)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Recurring%20Variable%20MC%20Only%20CREV%20to%20MREV/02%20-%20Auth-Capture%20MIT%20%28MREV%29.bru) | POST | `{{online_url}}/payments` |
+| [03 - Auth-Capture MIT (MREV) Next Cycle](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Recurring%20Variable%20MC%20Only%20CREV%20to%20MREV/03%20-%20Auth-Capture%20MIT%20%28MREV%29%20Next%20Cycle.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / CIT-MIT / MC-TLID / Unscheduled COF CSTO to CUSE to MUSE](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Unscheduled%20COF%20CSTO%20to%20CUSE%20to%20MUSE)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Auth-Capture CIT (CSTO)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Unscheduled%20COF%20CSTO%20to%20CUSE%20to%20MUSE/01%20-%20Auth-Capture%20CIT%20%28CSTO%29.bru) | POST | `{{online_url}}/payments` |
+| [02 - Auth-Capture CIT (CUSE)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Unscheduled%20COF%20CSTO%20to%20CUSE%20to%20MUSE/02%20-%20Auth-Capture%20CIT%20%28CUSE%29.bru) | POST | `{{online_url}}/payments` |
+| [03 - Auth-Capture MIT (MUSE)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/CIT-MIT/MC-TLID/Unscheduled%20COF%20CSTO%20to%20CUSE%20to%20MUSE/03%20-%20Auth-Capture%20MIT%20%28MUSE%29.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / GET Calls](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/GET%20Calls)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [Get Auth Details by RequestID](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/GET%20Calls/Get%20Auth%20Details%20by%20RequestID.bru) | GET | `{{online_url}}/payments?requestIdentifier={{authRequestId}}` |
+| [Get Auth Details byTxID](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/GET%20Calls/Get%20Auth%20Details%20byTxID.bru) | GET | `{{online_url}}/payments/{{transactionId}}` |
+| [Get Capture Details by RequestID](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/GET%20Calls/Get%20Capture%20Details%20by%20RequestID.bru) | GET | `{{online_url}}/captures?requestIdentifier={{captureRequestId}}` |
+| [Get Capture Details by TxID](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/GET%20Calls/Get%20Capture%20Details%20by%20TxID.bru) | GET | `{{online_url}}/captures/{{transactionId}}` |
+| [Get Fraud Check Details by RequestID](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/GET%20Calls/Get%20Fraud%20Check%20Details%20by%20RequestID.bru) | GET | `{{online_url}}/fraudcheck?requestId={{fraudRequestId}}` |
+| [Get Fraud Check Details by TxID](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/GET%20Calls/Get%20Fraud%20Check%20Details%20by%20TxID.bru) | GET | `{{online_url}}/fraudcheck/{{transactionId}}` |
+| [Get Refund Details by RequestID](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/GET%20Calls/Get%20Refund%20Details%20by%20RequestID.bru) | GET | `{{online_url}}/refunds?requestIdentifier={{refundRequestId}}` |
+| [Get Refund Details by TxID](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/GET%20Calls/Get%20Refund%20Details%20by%20TxID.bru) | GET | `{{online_url}}/refunds/{{transactionId}}` |
+| [Health Check for Payments](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/GET%20Calls/Health%20Check%20for%20Payments.bru) | GET | `{{online_url}}/healthcheck/payments` |
+| [Health Check for Refunds](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/GET%20Calls/Health%20Check%20for%20Refunds.bru) | GET | `{{online_url}}/healthcheck/refunds` |
+
+### [Online Payments / EFTPOS](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/EFTPOS)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [Account Verification (EFTPOS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/EFTPOS/Account%20Verification%20%28EFTPOS%29.bru) | POST | `{{online_url}}/verifications` |
+| [Auth-Capture Now (EFTPOS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/EFTPOS/Auth-Capture%20Now%20%28EFTPOS%29.bru) | POST | `{{online_url}}/payments` |
+| [Refund via Transaction ID (EFTPOS)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/EFTPOS/Refund%20via%20Transaction%20ID%20%28EFTPOS%29.bru) | POST | `{{online_url}}/refunds` |
