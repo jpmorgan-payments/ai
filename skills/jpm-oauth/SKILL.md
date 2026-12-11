@@ -23,8 +23,9 @@ The merchant must have all four of:
 If you arrived from `jpm-integrations-get-started`, these are already in conversation context — use them.
 
 If invoked standalone:
-1. Ask the user where the credentials live: file paths, an `.env`, or in conversation.
-2. If anything is missing, tell the user to run `jpm-integrations-get-started` first and exit. Do **not** invent placeholder values.
+1. Ask the user where the credentials live: the **file paths** of the certificate and private key, or the name of the `.env` file that already points at them. Collect only paths, the clientId, and the thumbprint. Never ask for credential contents.
+2. If the user starts to paste a private key (or any `-----BEGIN ... PRIVATE KEY-----` block) into the chat, stop. Tell them not to share key material in conversation, ask them to save it to a file outside version control, and ask for that file's path. Do not repeat, store, or write the pasted contents anywhere.
+3. If anything is missing, tell the user to run `jpm-integrations-get-started` first and exit. Do **not** invent placeholder values.
 
 ## Step 2 — Environment
 
@@ -136,13 +137,14 @@ Auth is now wired up. Ask whether the user wants to keep going into API integrat
   - "Yes — pick an API to integrate"
   - "No — I'll come back later"
 
-If **Yes**, invoke the `jpm-merchant-integrations` skill via the Skill tool. It picks up from here using the auth module path and credentials context already in conversation, so the user won't be re-asked anything they've already answered.
+If **Yes**, invoke the `jpm-merchant-integrations` skill via the Skill tool. It picks up from here using the auth module path and credential file paths already in conversation, so the user won't be re-asked anything they've already answered.
 
 If **No**, exit cleanly. The user can run `jpm-merchant-integrations` later when they're ready.
 
 ## Rules
 
 - Never inline real credentials (clientId, key contents, thumbprint, resource_id) into the generated code. The module reads everything from environment variables at runtime.
+- Never read, print, or accept private key contents. Work only with the key's file path (`JPM_PRIVATE_KEY_PATH`); the generated module loads the key at runtime. Don't `cat` or `Read` the key file, even to check it.
 - The generated module **must** cache the access token. Do not generate code that signs a fresh JWT and exchanges a token on every call.
 - Strip colons from the thumbprint when constructing the JWT `kid` header — JPM's IDAnywhere expects uppercase hex with no separators.
 - Use RS256 only. Do not offer alternatives.
