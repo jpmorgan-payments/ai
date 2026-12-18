@@ -70,7 +70,7 @@ CPM has its own host, separate from the `api-ms` host shared by Online Payments,
 
 Use these sample requests to understand how to interact with the Consumer Profile Management API. When generating code use these examples as a reference. They are the calls the API accepts, so if a documentation page shows a different path, header, or body shape, follow the collection.
 
-### [Consumer Profile Management (folder root)](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Consumer%20Profile%20Management)
+### [Consumer Profile Management](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Consumer%20Profile%20Management)
 
 | Request | Method | Endpoint |
 | --- | --- | --- |

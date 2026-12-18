@@ -139,6 +139,12 @@ Then pass the resulting CAVV + ECI into an Online Payments authorization in CAT 
 
 Use these sample requests to understand how to interact with the 3-D Secure API. When generating code use these examples as a reference.
 
+### [3-D Secure](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/3-D%20Secure)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [Find an authentication request](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/3-D%20Secure/Find%20an%20authentication%20request.bru) | GET | `{{3ds_url}}/authentications/{{3dsauthid}}` |
+
 ### [3-D Secure / Frictionless](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/3-D%20Secure/Frictionless)
 
 | Request | Method | Endpoint |
