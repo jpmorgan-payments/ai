@@ -378,6 +378,7 @@ Use these sample requests to understand how to interact with the Checkout API. W
 | [06 CIT Unscheduled](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Checkout/00%20Runbook/02%20Payment%20Methods/06%20CIT%20Unscheduled.bru) | POST | `{{checkout_url}}/intent` |
 | [07 LPM](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Checkout/00%20Runbook/02%20Payment%20Methods/07%20LPM.bru) | POST | `{{checkout_url}}/intent` |
 | [08 Intent (Shipping Methods)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Checkout/00%20Runbook/02%20Payment%20Methods/08%20Intent%20%28Shipping%20Methods%29.bru) | POST | `{{checkout_url}}/intent` |
+| [09 Intent Auth Capture Now (Konek)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Checkout/00%20Runbook/02%20Payment%20Methods/09%20Intent%20Auth%20Capture%20Now%20%28Konek%29.bru) | POST | `{{checkout_url}}/intent` |
 
 ### [Checkout / 00 Runbook / 03 EU Local Payment Methods](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Checkout/00%20Runbook/03%20EU%20Local%20Payment%20Methods)
 

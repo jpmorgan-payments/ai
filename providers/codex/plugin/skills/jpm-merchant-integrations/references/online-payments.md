@@ -373,6 +373,200 @@ Use these sample requests to understand how to interact with the online payments
 | [06 Auth (Manual) (Fraud Check Negative)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/18%20Obtain%20a%20Fraud%20Score/06%20Auth%20%28Manual%29%20%28Fraud%20Check%20Negative%29.bru) | POST | `{{online_url}}/payments` |
 | [07 Auth (Manual) (Fraud Check)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/18%20Obtain%20a%20Fraud%20Score/07%20Auth%20%28Manual%29%20%28Fraud%20Check%29.bru) | POST | `{{online_url}}/payments` |
 
+### [Online Payments / 00 Runbook / 19 Interac Konek / 01 Sale (Capture NOW)](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/01%20Sale%20%28Capture%20NOW%29)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Single)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/01%20Sale%20%28Capture%20NOW%29/01%20-%20Create%20Payment%20Consent%20%28Single%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/01%20Sale%20%28Capture%20NOW%29/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Auth-Capture (Now)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/01%20Sale%20%28Capture%20NOW%29/03%20-%20Auth-Capture%20%28Now%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Get Transaction by Transaction Id](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/01%20Sale%20%28Capture%20NOW%29/04%20-%20Get%20Transaction%20by%20Transaction%20Id.bru) | GET | `{{online_url}}/payments/{{konekTransactionId}}` |
+| [05 - Get Transaction by Request Id](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/01%20Sale%20%28Capture%20NOW%29/05%20-%20Get%20Transaction%20by%20Request%20Id.bru) | GET | `{{online_url}}/payments?requestIdentifier={{konekRequestId}}` |
+| [06 - Refund - Full](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/01%20Sale%20%28Capture%20NOW%29/06%20-%20Refund%20-%20Full.bru) | POST | `{{online_url}}/refunds` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 02 Sale - Partial Refunds](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/02%20Sale%20-%20Partial%20Refunds)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Single)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/02%20Sale%20-%20Partial%20Refunds/01%20-%20Create%20Payment%20Consent%20%28Single%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/02%20Sale%20-%20Partial%20Refunds/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Auth-Capture (Now)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/02%20Sale%20-%20Partial%20Refunds/03%20-%20Auth-Capture%20%28Now%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Refund - Partial (60.00)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/02%20Sale%20-%20Partial%20Refunds/04%20-%20Refund%20-%20Partial%20%2860.00%29.bru) | POST | `{{online_url}}/refunds` |
+| [05 - Refund - Partial Remaining (40.00)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/02%20Sale%20-%20Partial%20Refunds/05%20-%20Refund%20-%20Partial%20Remaining%20%2840.00%29.bru) | POST | `{{online_url}}/refunds` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 03 Auth then Capture (Full)](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/03%20Auth%20then%20Capture%20%28Full%29)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Single)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/03%20Auth%20then%20Capture%20%28Full%29/01%20-%20Create%20Payment%20Consent%20%28Single%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/03%20Auth%20then%20Capture%20%28Full%29/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/03%20Auth%20then%20Capture%20%28Full%29/03%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Capture (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/03%20Auth%20then%20Capture%20%28Full%29/04%20-%20Capture%20%28Full%29.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+| [05 - Get Transaction by Transaction Id](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/03%20Auth%20then%20Capture%20%28Full%29/05%20-%20Get%20Transaction%20by%20Transaction%20Id.bru) | GET | `{{online_url}}/payments/{{konekTransactionId}}` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 04 Auth then Capture (Partial)](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/04%20Auth%20then%20Capture%20%28Partial%29)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Single)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/04%20Auth%20then%20Capture%20%28Partial%29/01%20-%20Create%20Payment%20Consent%20%28Single%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/04%20Auth%20then%20Capture%20%28Partial%29/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/04%20Auth%20then%20Capture%20%28Partial%29/03%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Capture (Partial)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/04%20Auth%20then%20Capture%20%28Partial%29/04%20-%20Capture%20%28Partial%29.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 05 Auth then Capture (PATCH)](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/05%20Auth%20then%20Capture%20%28PATCH%29)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Single)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/05%20Auth%20then%20Capture%20%28PATCH%29/01%20-%20Create%20Payment%20Consent%20%28Single%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/05%20Auth%20then%20Capture%20%28PATCH%29/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/05%20Auth%20then%20Capture%20%28PATCH%29/03%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Capture via PATCH (captureMethod NOW)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/05%20Auth%20then%20Capture%20%28PATCH%29/04%20-%20Capture%20via%20PATCH%20%28captureMethod%20NOW%29.bru) | PATCH | `{{online_url}}/payments/{{konekTransactionId}}` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 06 Delayed Capture](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/06%20Delayed%20Capture)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Single)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/06%20Delayed%20Capture/01%20-%20Create%20Payment%20Consent%20%28Single%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/06%20Delayed%20Capture/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Auth-Capture (Delayed)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/06%20Delayed%20Capture/03%20-%20Auth-Capture%20%28Delayed%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Get Transaction by Transaction Id](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/06%20Delayed%20Capture/04%20-%20Get%20Transaction%20by%20Transaction%20Id.bru) | GET | `{{online_url}}/payments/{{konekTransactionId}}` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 07 Pre-Auth Multi-Capture](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/07%20Pre-Auth%20Multi-Capture)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Single)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/07%20Pre-Auth%20Multi-Capture/01%20-%20Create%20Payment%20Consent%20%28Single%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/07%20Pre-Auth%20Multi-Capture/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Pre-Auth (Estimated Amount)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/07%20Pre-Auth%20Multi-Capture/03%20-%20Pre-Auth%20%28Estimated%20Amount%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Multi-Capture 1 of 3](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/07%20Pre-Auth%20Multi-Capture/04%20-%20Multi-Capture%201%20of%203.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+| [05 - Multi-Capture 2 of 3](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/07%20Pre-Auth%20Multi-Capture/05%20-%20Multi-Capture%202%20of%203.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+| [06 - Multi-Capture 3 of 3 (Final)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/07%20Pre-Auth%20Multi-Capture/06%20-%20Multi-Capture%203%20of%203%20%28Final%29.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 08 Pre-Auth Over-Auth Tolerance](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/08%20Pre-Auth%20Over-Auth%20Tolerance)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Single)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/08%20Pre-Auth%20Over-Auth%20Tolerance/01%20-%20Create%20Payment%20Consent%20%28Single%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/08%20Pre-Auth%20Over-Auth%20Tolerance/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Pre-Auth (Estimated Amount)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/08%20Pre-Auth%20Over-Auth%20Tolerance/03%20-%20Pre-Auth%20%28Estimated%20Amount%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Capture (Over Auth - Tolerance)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/08%20Pre-Auth%20Over-Auth%20Tolerance/04%20-%20Capture%20%28Over%20Auth%20-%20Tolerance%29.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 09 Void](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/09%20Void)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Single)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/09%20Void/01%20-%20Create%20Payment%20Consent%20%28Single%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/09%20Void/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/09%20Void/03%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Void (Full)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/09%20Void/04%20-%20Void%20%28Full%29.bru) | PATCH | `{{online_url}}/payments/{{konekTransactionId}}` |
+| [05 - Get Transaction (Voided)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/09%20Void/05%20-%20Get%20Transaction%20%28Voided%29.bru) | GET | `{{online_url}}/payments/{{konekTransactionId}}` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 10 Consent Cancel](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/10%20Consent%20Cancel)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Single)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/10%20Consent%20Cancel/01%20-%20Create%20Payment%20Consent%20%28Single%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/10%20Consent%20Cancel/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Cancel Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/10%20Consent%20Cancel/03%20-%20Cancel%20Payment%20Consent.bru) | PATCH | `{{online_url_v1}}/payment-consents/{{konekConsentId}}/cancel?consentType=KONEK` |
+| [04 - Get Payment Consent (Cancelled)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/10%20Consent%20Cancel/04%20-%20Get%20Payment%20Consent%20%28Cancelled%29.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [05 - Auth with Cancelled Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/10%20Consent%20Cancel/05%20-%20Auth%20with%20Cancelled%20Consent.bru) | POST | `{{online_url}}/payments` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 11 Recurring - Subscription (Monthly)](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/11%20Recurring%20-%20Subscription%20%28Monthly%29)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Recurring Subscription)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/11%20Recurring%20-%20Subscription%20%28Monthly%29/01%20-%20Create%20Payment%20Consent%20%28Recurring%20Subscription%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/11%20Recurring%20-%20Subscription%20%28Monthly%29/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Recurring FIRST - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/11%20Recurring%20-%20Subscription%20%28Monthly%29/03%20-%20Recurring%20FIRST%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Capture FIRST](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/11%20Recurring%20-%20Subscription%20%28Monthly%29/04%20-%20Capture%20FIRST.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+| [05 - Recurring SUBSEQUENT - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/11%20Recurring%20-%20Subscription%20%28Monthly%29/05%20-%20Recurring%20SUBSEQUENT%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [06 - Capture SUBSEQUENT](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/11%20Recurring%20-%20Subscription%20%28Monthly%29/06%20-%20Capture%20SUBSEQUENT.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 12 Recurring - Top-Up (Monthly)](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/12%20Recurring%20-%20Top-Up%20%28Monthly%29)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Recurring Top-Up)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/12%20Recurring%20-%20Top-Up%20%28Monthly%29/01%20-%20Create%20Payment%20Consent%20%28Recurring%20Top-Up%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/12%20Recurring%20-%20Top-Up%20%28Monthly%29/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Recurring FIRST - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/12%20Recurring%20-%20Top-Up%20%28Monthly%29/03%20-%20Recurring%20FIRST%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Capture FIRST](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/12%20Recurring%20-%20Top-Up%20%28Monthly%29/04%20-%20Capture%20FIRST.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+| [05 - Recurring SUBSEQUENT - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/12%20Recurring%20-%20Top-Up%20%28Monthly%29/05%20-%20Recurring%20SUBSEQUENT%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [06 - Capture SUBSEQUENT](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/12%20Recurring%20-%20Top-Up%20%28Monthly%29/06%20-%20Capture%20SUBSEQUENT.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 13 Recurring - Pay-As-You-Go (Monthly)](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/13%20Recurring%20-%20Pay-As-You-Go%20%28Monthly%29)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Recurring Pay-As-You-Go)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/13%20Recurring%20-%20Pay-As-You-Go%20%28Monthly%29/01%20-%20Create%20Payment%20Consent%20%28Recurring%20Pay-As-You-Go%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/13%20Recurring%20-%20Pay-As-You-Go%20%28Monthly%29/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Recurring FIRST - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/13%20Recurring%20-%20Pay-As-You-Go%20%28Monthly%29/03%20-%20Recurring%20FIRST%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Capture FIRST](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/13%20Recurring%20-%20Pay-As-You-Go%20%28Monthly%29/04%20-%20Capture%20FIRST.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+| [05 - Recurring SUBSEQUENT - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/13%20Recurring%20-%20Pay-As-You-Go%20%28Monthly%29/05%20-%20Recurring%20SUBSEQUENT%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [06 - Capture SUBSEQUENT](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/13%20Recurring%20-%20Pay-As-You-Go%20%28Monthly%29/06%20-%20Capture%20SUBSEQUENT.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 14 Recurring - EBP (Monthly)](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/14%20Recurring%20-%20EBP%20%28Monthly%29)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Recurring EBP)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/14%20Recurring%20-%20EBP%20%28Monthly%29/01%20-%20Create%20Payment%20Consent%20%28Recurring%20EBP%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/14%20Recurring%20-%20EBP%20%28Monthly%29/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Recurring FIRST - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/14%20Recurring%20-%20EBP%20%28Monthly%29/03%20-%20Recurring%20FIRST%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Capture FIRST](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/14%20Recurring%20-%20EBP%20%28Monthly%29/04%20-%20Capture%20FIRST.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+| [05 - Recurring SUBSEQUENT - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/14%20Recurring%20-%20EBP%20%28Monthly%29/05%20-%20Recurring%20SUBSEQUENT%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [06 - Capture SUBSEQUENT](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/14%20Recurring%20-%20EBP%20%28Monthly%29/06%20-%20Capture%20SUBSEQUENT.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 15 Mixed Cart - EBP Daily](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/15%20Mixed%20Cart%20-%20EBP%20Daily)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Mixed Cart EBP Daily)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/15%20Mixed%20Cart%20-%20EBP%20Daily/01%20-%20Create%20Payment%20Consent%20%28Mixed%20Cart%20EBP%20Daily%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/15%20Mixed%20Cart%20-%20EBP%20Daily/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Recurring FIRST - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/15%20Mixed%20Cart%20-%20EBP%20Daily/03%20-%20Recurring%20FIRST%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Capture FIRST](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/15%20Mixed%20Cart%20-%20EBP%20Daily/04%20-%20Capture%20FIRST.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+| [05 - Recurring SUBSEQUENT - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/15%20Mixed%20Cart%20-%20EBP%20Daily/05%20-%20Recurring%20SUBSEQUENT%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [06 - Capture SUBSEQUENT](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/15%20Mixed%20Cart%20-%20EBP%20Daily/06%20-%20Capture%20SUBSEQUENT.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 16 Mixed Cart - EBP Weekly](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/16%20Mixed%20Cart%20-%20EBP%20Weekly)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Mixed Cart EBP Weekly)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/16%20Mixed%20Cart%20-%20EBP%20Weekly/01%20-%20Create%20Payment%20Consent%20%28Mixed%20Cart%20EBP%20Weekly%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/16%20Mixed%20Cart%20-%20EBP%20Weekly/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Recurring FIRST - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/16%20Mixed%20Cart%20-%20EBP%20Weekly/03%20-%20Recurring%20FIRST%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Capture FIRST](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/16%20Mixed%20Cart%20-%20EBP%20Weekly/04%20-%20Capture%20FIRST.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+| [05 - Recurring SUBSEQUENT - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/16%20Mixed%20Cart%20-%20EBP%20Weekly/05%20-%20Recurring%20SUBSEQUENT%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [06 - Capture SUBSEQUENT](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/16%20Mixed%20Cart%20-%20EBP%20Weekly/06%20-%20Capture%20SUBSEQUENT.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 17 Mixed Cart - EBP Monthly](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/17%20Mixed%20Cart%20-%20EBP%20Monthly)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Mixed Cart EBP Monthly)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/17%20Mixed%20Cart%20-%20EBP%20Monthly/01%20-%20Create%20Payment%20Consent%20%28Mixed%20Cart%20EBP%20Monthly%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/17%20Mixed%20Cart%20-%20EBP%20Monthly/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Recurring FIRST - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/17%20Mixed%20Cart%20-%20EBP%20Monthly/03%20-%20Recurring%20FIRST%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Capture FIRST](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/17%20Mixed%20Cart%20-%20EBP%20Monthly/04%20-%20Capture%20FIRST.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+| [05 - Recurring SUBSEQUENT - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/17%20Mixed%20Cart%20-%20EBP%20Monthly/05%20-%20Recurring%20SUBSEQUENT%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [06 - Capture SUBSEQUENT](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/17%20Mixed%20Cart%20-%20EBP%20Monthly/06%20-%20Capture%20SUBSEQUENT.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 18 Multi-Item Cart - All Recurring](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/18%20Multi-Item%20Cart%20-%20All%20Recurring)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Multi-Item All Recurring)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/18%20Multi-Item%20Cart%20-%20All%20Recurring/01%20-%20Create%20Payment%20Consent%20%28Multi-Item%20All%20Recurring%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/18%20Multi-Item%20Cart%20-%20All%20Recurring/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Recurring FIRST - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/18%20Multi-Item%20Cart%20-%20All%20Recurring/03%20-%20Recurring%20FIRST%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [04 - Capture FIRST](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/18%20Multi-Item%20Cart%20-%20All%20Recurring/04%20-%20Capture%20FIRST.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+| [05 - Recurring SUBSEQUENT - Auth (Manual)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/18%20Multi-Item%20Cart%20-%20All%20Recurring/05%20-%20Recurring%20SUBSEQUENT%20-%20Auth%20%28Manual%29.bru) | POST | `{{online_url}}/payments` |
+| [06 - Capture SUBSEQUENT](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/18%20Multi-Item%20Cart%20-%20All%20Recurring/06%20-%20Capture%20SUBSEQUENT.bru) | POST | `{{online_url}}/payments/{{konekTransactionId}}/captures` |
+
+### [Online Payments / 00 Runbook / 19 Interac Konek / 19 Multi-Item Cart - Single Items + Fee](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/19%20Multi-Item%20Cart%20-%20Single%20Items%20%2B%20Fee)
+
+| Request | Method | Endpoint |
+| --- | --- | --- |
+| [01 - Create Payment Consent (Multi-Item + Fee)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/19%20Multi-Item%20Cart%20-%20Single%20Items%20%2B%20Fee/01%20-%20Create%20Payment%20Consent%20%28Multi-Item%20%2B%20Fee%29.bru) | POST | `{{online_url_v1}}/payment-consents` |
+| [02 - Get Payment Consent](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/19%20Multi-Item%20Cart%20-%20Single%20Items%20%2B%20Fee/02%20-%20Get%20Payment%20Consent.bru) | GET | `{{online_url_v1}}/payment-consents/{{konekConsentId}}?consentType=KONEK` |
+| [03 - Auth-Capture (Now)](https://github.com/jpmorgan-payments/api-collections/blob/refs/heads/main/merchant-services/Online%20Payments/00%20Runbook/19%20Interac%20Konek/19%20Multi-Item%20Cart%20-%20Single%20Items%20%2B%20Fee/03%20-%20Auth-Capture%20%28Now%29.bru) | POST | `{{online_url}}/payments` |
+
 ### [Online Payments / Level 2 and Level 3](https://github.com/jpmorgan-payments/api-collections/tree/refs/heads/main/merchant-services/Online%20Payments/Level%202%20and%20Level%203)
 
 | Request | Method | Endpoint |
